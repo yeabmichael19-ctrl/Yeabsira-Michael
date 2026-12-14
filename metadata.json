@@ -1,0 +1,6 @@
+{
+  "name": "IT'S GEKKO — Documentary Visual Asset Studio",
+  "description": "Visual research, 780-second dual-track master timeline, 78 real-world footage briefs, and 41 custom 16:9 animated motion graphics for the 13-minute IT'S GEKKO investigative documentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

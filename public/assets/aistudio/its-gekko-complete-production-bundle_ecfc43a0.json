@@ -1,0 +1,2319 @@
+{
+  "exportedAt": "2026-12-14T11:49:27.181Z",
+  "channel": "IT'S GEKKO",
+  "documentaryProject": {
+    "title": "How Two American Companies Tax Almost Every Purchase on Earth (And Why the World Is Fighting Back)",
+    "originFlashpoint": "A R$ 10 ($2.00) coconut water scan on a street corner in São Paulo, Brazil — and why Washington threatened 25% tariffs over it.",
+    "tightCut13m": {
+      "metadata": {
+        "workingTitle": "How Two American Companies Tax Almost Every Purchase on Earth — 13-Minute Tight Cut",
+        "totalRuntime": "13:00",
+        "estimatedWordCount": 2010,
+        "pacingWpm": "155 WPM (Tight High-Retention Documentary Cut)",
+        "originFlashpoint": "A R$ 10 ($2.00) coconut water scan on a street corner in São Paulo, Brazil — and why Washington threatened 25% tariffs over it."
+      },
+      "beats": [
+        {
+          "id": "13m-beat-01",
+          "beatNumber": "01",
+          "act": "Act I · Origin & Mechanics",
+          "timeRange": "00:00 – 01:25",
+          "durationSec": 85,
+          "title": "Cold Open: The $2 Coconut That Sparked a U.S. Trade War",
+          "locationTag": "São Paulo, Brazil → Washington, D.C.",
+          "originBridge": "Opens on one real street transaction in São Paulo that escalated into a U.S. Section 301 trade clash.",
+          "narration": [
+            "A humid afternoon in São Paulo, Brazil. A woman buys a cold coconut from a street cart, scans a paper QR code with her phone, and hits send. Ten reais—two U.S. dollars. Instant. Zero cash. Zero card. Zero fee.",
+            "Now jump five thousand miles north to Washington, D.C. Because in July 2025, that two-dollar scan—and nearly eighty billion more like it—triggered an official trade investigation by the United States government. By mid-2026, U.S. Trade Representative Jamieson Greer’s office declared Brazil’s free Central Bank app, Pix, \"unreasonable or discriminatory\"—putting 25% retaliatory tariffs on the table.",
+            "Why would Washington threaten tariffs over a free payment app? Follow the money, and you hit two American companies sitting inside almost every wallet on Earth: Visa and Mastercard. Together, they sit across more than $26 trillion in annual spending—controlling 85% to 90% of card purchases outside China and Russia. And right now, the world is fighting back."
+          ],
+          "visualAndMapCues": [
+            "[FIELD / ARCHIVE] Tight 35mm São Paulo QR scan + crisp chime SFX.",
+            "[MAP ZOOM] Rapid sweep north from São Paulo to USTR Washington, D.C. with \"SECTION 301 · 25% TARIFF THREAT\" stamp.",
+            "[GLOBAL OVERLAY] Card network rails glowing across 200+ territories while China and Russia dim."
+          ],
+          "keyStats": [
+            "July 2025 USTR Section 301 investigation",
+            "25% tariff threat (mid-2026)",
+            "$26.3T+ combined Visa/Mastercard volume",
+            "85%–90%+ card share ex-China & Russia"
+          ],
+          "leadersAndOrgs": [
+            "Amb. Jamieson Greer (USTR)",
+            "Central Bank of Brazil",
+            "President Lula da Silva",
+            "Visa & Mastercard"
+          ],
+          "countries": [
+            "Brazil",
+            "United States"
+          ]
+        },
+        {
+          "id": "13m-beat-02",
+          "beatNumber": "02",
+          "act": "Act I · Origin & Mechanics",
+          "timeRange": "01:25 – 02:55",
+          "durationSec": 90,
+          "title": "The 60% Margin Machine & The 1958 Fresno Chaos",
+          "locationTag": "Fresno, California → Wall Street",
+          "originBridge": "Combines the corporate profit anatomy with Dee Hock’s 1958–1976 origin story in one brisk sequence.",
+          "narration": [
+            "Look at the scale of this tollbooth. In fiscal year 2026, Visa moved $15.7 trillion in payments volume—generating $45.9 billion in revenue and $23.5 billion in profit on a 61.2% operating margin with just 34,800 employees. Mastercard sits right beside it: $10.6 trillion in 2025 gross dollar volume, a 57.6% margin, and over $16.9 billion in trailing annual profit. Retail giants fight for 3% margins. Visa and Mastercard clear roughly sixty cents on the dollar.",
+            "Here is the twist: they don’t keep the whole 2.35% swipe fee you hear about. Seventy to eighty percent—the interchange fee—goes to your issuing bank to fund cash-back rewards. Visa and Mastercard take the smaller network slice. Yet they *set* the interchange schedules, competing for banks by promising higher merchant fees—a trap economists call \"reverse competition.\"",
+            "It all started in chaos in September 1958, when Bank of America mailed 60,000 unsolicited BankAmericards across Fresno, California. Forgeries and defaults nearly killed it—until banker Dee Hock restructured it in 1970 into a neutral bank cooperative, rebranded globally in 1976 as Visa, racing rival Interbank—Mastercard—to wire two hundred countries together."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Operating Margins: Walmart/Retail (~3%–7%) vs. Mastercard (57.6%) vs. Visa (61.2%).",
+            "[DIAGRAM] 4-Party split: 70%–80% Interchange to Issuing Bank vs. Network Assessment fee.",
+            "[ARCHIVE] 1958 Fresno drop & Dee Hock timeline (1958 → 1970 NBI → 1976 Visa)."
+          ],
+          "keyStats": [
+            "Visa FY26: $15.7T / $45.9B rev / 61.2% margin / 34,800 staff",
+            "Mastercard: $10.6T GDV / 57.6% margin / >$16.9B TTM profit",
+            "1958 Fresno Drop: 60,000 cards → 1970 NBI → 1976 Visa"
+          ],
+          "leadersAndOrgs": [
+            "Dee Hock",
+            "Ryan McInerney (Visa)",
+            "Michael Miebach (Mastercard)",
+            "Bank of America"
+          ],
+          "countries": [
+            "United States",
+            "Global"
+          ]
+        },
+        {
+          "id": "13m-beat-03",
+          "beatNumber": "03",
+          "act": "Act II · Inside America",
+          "timeRange": "02:55 – 04:50",
+          "durationSec": 115,
+          "title": "Inside America: The $198 Billion Hidden Grocery Tax",
+          "locationTag": "Washington, D.C. & New York Federal Court",
+          "originBridge": "Exposes why Americans pay the highest card fees in the developed world—and the 3-front domestic crackdown.",
+          "narration": [
+            "The wild part? Americans pay the highest card fees in the developed world. According to the Nilson Report, U.S. merchants paid $198.25 billion in swipe fees in 2025—including $118.8 billion on Visa and Mastercard credit cards alone. Stores bake that straight into groceries and gas, costing the average American family over $1,200 a year.",
+            "And Federal Reserve Bank of Boston economists exposed a \"Reverse Robin Hood\" transfer inside those prices: low-income shoppers paying cash or debit absorb the hidden inflation without earning points, quietly transferring $15 billion to $30 billion a year toward affluent rewards-card holders—though banks argue rewards track credit scores, not income.",
+            "Now Washington is fighting on three fronts. On September 24, 2024, the DOJ sued Visa for monopolizing 60%+ of U.S. debit and allegedly paying Apple, PayPal, and Square not to compete; on June 23, 2025, a federal judge refused to dismiss the suit. Meanwhile, after a judge rejected a $30 billion merchant settlement, Visa and Mastercard proposed a $38 billion deal that mega-retailers like Walmart still contest. And in January 2026, Senators Dick Durbin and Roger Marshall reintroduced the Credit Card Competition Act to break credit-routing monopolies—backed publicly by President Donald Trump."
+          ],
+          "visualAndMapCues": [
+            "[CHART] U.S. Swipe Fees: $172B (2023) → $187.2B (2024) → $198.25B (2025).",
+            "[INFOGRAPHIC] Boston Fed \"Reverse Robin Hood\" transfer ($15B–$30B/yr).",
+            "[TIMELINE] Sept 2024 DOJ Suit → June 2025 Dismissal Denied → $38B Deal → Jan 2026 CCCA + Trump."
+          ],
+          "keyStats": [
+            "$198.25B U.S. swipe fees in 2025 (>$1,200/family)",
+            "$15B–$30B Boston Fed regressive transfer estimate",
+            "60%+ / 65%+ alleged Visa debit monopoly (DOJ)",
+            "$38B revised settlement & Jan 2026 Durbin-Marshall bill"
+          ],
+          "leadersAndOrgs": [
+            "U.S. DOJ",
+            "Federal Reserve Bank of Boston",
+            "Sen. Dick Durbin & Sen. Roger Marshall",
+            "President Donald Trump",
+            "Merchants Payments Coalition"
+          ],
+          "countries": [
+            "United States"
+          ]
+        },
+        {
+          "id": "13m-beat-04",
+          "beatNumber": "04",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "04:50 – 06:20",
+          "durationSec": 90,
+          "title": "Sanctions Shock: Russia’s Dark Night & China’s Fortress",
+          "locationTag": "Moscow, Russia → Beijing, China",
+          "originBridge": "Shows the geopolitical wake-up call that pushed major powers out of Western card networks.",
+          "narration": [
+            "For the rest of the world, this isn’t about grocery inflation—it’s about national security. In March 2022, days after Russia invaded Ukraine, Visa and Mastercard suspended Russian operations. Cards issued by Russian banks instantly died abroad.",
+            "Inside Russia, transactions kept moving only because Moscow had built NSPK and its domestic Mir network after 2014 sanctions—pushing Mir to nearly 100% of domestic card volume, even as secondary sanctions block it worldwide.",
+            "China built its fortress even earlier. Out of 828.1 billion global card purchases in 2025, Visa, China UnionPay, and Mastercard controlled roughly 97% combined—with UnionPay dominating mainland China alongside Alipay and WeChat Pay. Only in May 2024 did Mastercard finally begin clearing domestic yuan payments, and only via a mandatory joint venture with state-backed NetsUnion. Foreign ministries everywhere got the message: build your own rails—without plastic."
+          ],
+          "visualAndMapCues": [
+            "[MAP] March 2022 Russia cut-off animation; NSPK/Mir domestic ring glowing.",
+            "[CHART] Nilson 2025 Top 3 Global Networks (~97% of 828.1B purchases): Visa (40.76%), UnionPay (#2), Mastercard (#3).",
+            "[GRAPHIC] Beijing PBOC / May 2024 Mastercard NetsUnion JV milestone."
+          ],
+          "keyStats": [
+            "March 2022 Russia suspension → ~100% domestic Mir share",
+            "828.10B global card purchases (2025); Top 3 = ~97%",
+            "May 2024: Mastercard NetsUnion domestic RMB launch"
+          ],
+          "leadersAndOrgs": [
+            "Central Bank of Russia (NSPK / Mir)",
+            "People’s Bank of China",
+            "China UnionPay",
+            "NetsUnion"
+          ],
+          "countries": [
+            "Russia",
+            "China",
+            "Ukraine"
+          ]
+        },
+        {
+          "id": "13m-beat-05",
+          "beatNumber": "05",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "06:20 – 08:05",
+          "durationSec": 105,
+          "title": "India’s Takeover: 241 Billion Transactions at 0% Fee",
+          "locationTag": "Mumbai & New Delhi → 10+ Countries",
+          "originBridge": "Reveals how India’s zero-fee digital public highway scaled past physical card terminals.",
+          "narration": [
+            "India proved you don’t need card machines to digitize a billion-person economy. With fewer than ten million POS terminals nationwide, the Reserve Bank of India and NPCI—led by CEO Dilip Asbe—built UPI: instant bank-to-bank QR payments at a legally mandated zero-percent merchant fee.",
+            "The numbers are staggering. In fiscal year 2025–2026, UPI processed over 241.6 billion transactions worth 314 lakh crore rupees—more than $3.3 trillion U.S. dollars. In October 2026 alone, UPI hit 25.47 billion transactions—over 800 million payments every single day across 750+ banks.",
+            "Then India linked its domestic card network, RuPay—and ONLY RuPay—to over 50 million UPI QR codes. RuPay’s credit card share vaulted from ~3% to 16%–18%, capturing nearly 40% of new credit cards issued. Visa still leads high-value premium cards at ~43.5%, but India is now exporting UPI live across 10 to 12 countries—from Singapore and the UAE to France and Greece."
+          ],
+          "visualAndMapCues": [
+            "[B-ROLL] Vibrant street market QR scan + live counter hitting 241.6B transactions / ₹314T.",
+            "[CHART] <10M POS Card Terminals vs. 50M+ UPI QR Merchants; RuPay 3% → 16%–18% (~40% new issuance).",
+            "[MAP] Mumbai hub radiating to UAE, Singapore, France, Greece, Sri Lanka, Nepal, Mauritius."
+          ],
+          "keyStats": [
+            "FY25–26 UPI: 241.6B txs / ₹314T (~$3.3T+ USD)",
+            "Oct 2026 peak: 25.47B txs / ₹31.53T (~$335B)",
+            "0% MDR mandated on UPI & RuPay debit",
+            "10–12 countries live internationally"
+          ],
+          "leadersAndOrgs": [
+            "Dilip Asbe (CEO, NPCI)",
+            "Reserve Bank of India (RBI)",
+            "RuPay",
+            "NPCI International"
+          ],
+          "countries": [
+            "India",
+            "UAE",
+            "Singapore",
+            "France",
+            "Greece"
+          ]
+        },
+        {
+          "id": "13m-beat-06",
+          "beatNumber": "06",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "08:05 – 09:40",
+          "durationSec": 95,
+          "title": "Back to Brazil: Pix vs. Washington’s Contradiction",
+          "locationTag": "Brasília, Brazil ↔ Washington, D.C.",
+          "originBridge": "Ties back directly to the opening coconut purchase and exposes the U.S. domestic-vs.-foreign policy clash.",
+          "narration": [
+            "Now return to that $2 coconut in São Paulo. In November 2020, Brazil’s Central Bank Governor Roberto Campos Neto made Pix mandatory for every major bank. Under current Governor Gabriel Galípolo, over 90% of Brazilian adults—170 to 180 million people—now use it. In 2025, Pix moved 79.8 billion transactions worth 35.4 trillion reais—$6.74 trillion U.S. dollars. In the first half of 2026, Pix captured 55.2% of all Brazilian payments, beating credit cards in e-commerce.",
+            "That’s why Washington intervened. In July 2025, the USTR hit Brazil with a Section 301 investigation and threatened 25% tariffs in mid-2026, arguing the Central Bank shouldn’t regulate and run a free competitor to U.S. networks. President Lula’s government compared attacking Pix to attacking public sanitation.",
+            "And notice the paradox: inside America, the DOJ is suing Visa and Congress is fighting to cut swipe fees—yet abroad, Washington threatens tariffs against Brazil for building a free system that worked."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Brazil H1 2026: Pix = 55.2% of 79.7B total payments (R$ 35.4T / $6.74T in 2025).",
+            "[SPLIT SCREEN] Washington DOJ & CCCA fighting Visa fees vs. USTR Section 301 targeting Brazil’s Pix."
+          ],
+          "keyStats": [
+            "2025 Pix: 79.8B txs / R$ 35.4T (~$6.74T USD)",
+            "H1 2026: 55.2% of all Brazilian payments",
+            ">90% adult adoption · 25% USTR tariff threat (2026)"
+          ],
+          "leadersAndOrgs": [
+            "Roberto Campos Neto",
+            "Gabriel Galípolo",
+            "President Lula da Silva",
+            "Central Bank of Brazil",
+            "USTR (Jamieson Greer)"
+          ],
+          "countries": [
+            "Brazil",
+            "United States"
+          ]
+        },
+        {
+          "id": "13m-beat-07",
+          "beatNumber": "07",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "09:40 – 11:30",
+          "durationSec": 110,
+          "title": "Europe, Australia & Africa: Caps, Wero & The $1.4T Leapfrog",
+          "locationTag": "London · Brussels · Sydney · Nairobi",
+          "originBridge": "Rapidly connects Western regulatory battles with Europe’s Wero/Digital Euro and Africa’s mobile-money surge.",
+          "narration": [
+            "Even America’s closest allies are closing the tollbooth. The EU capped bank interchange at 0.2% debit and 0.3% credit—yet Visa and Mastercard adapted by hiking uncapped network scheme fees. The UK’s Payment Systems Regulator found core UK scheme fees jumped at least 25% in real terms from 2017 to 2023—adding £170 million a year—and after Brexit, cross-border UK-to-EU online fees leaped five-fold to 1.15% debit and 1.5% credit until a January 2026 High Court ruling backed UK caps.",
+            "In 2026, Australia’s Reserve Bank slashed its consumer credit cap from 0.80% down to 0.30%. Meanwhile, European banks scaled Wero to roughly 57 to 60 million users over SEPA instant rails, and the ECB locked in a December 2026 political deal for the Digital Euro—targeting a 2027 pilot and 2029 launch.",
+            "And across Africa, mobile money skipped plastic altogether: GSMA’s 2026 report shows Sub-Saharan Africa moved $1.4 trillion in 2025—two-thirds of global mobile money—led by M-Pesa. To end World Bank-documented 8.46%–8.78% cross-border remittance fees routed through New York and London, Afreximbank’s PAPSS now links 24 central banks across 31+ countries for instant local-currency trade."
+          ],
+          "visualAndMapCues": [
+            "[STEP CHART] Brexit UK–EU Online Hike: 0.2%→1.15% Debit / 0.3%→1.5% Credit; Australia RBA 0.80%→0.30%.",
+            "[TIMELINE] Wero (57–60M users) + Digital Euro Dec 2026 deal (2027 pilot / 2029 launch).",
+            "[MAP] Africa: $1.4T mobile money + PAPSS connecting 24 central banks, bypassing NY/London."
+          ],
+          "keyStats": [
+            "UK PSR: ≥25% scheme hike (£170M/yr) · Brexit 5× online jump (1.15%/1.50%)",
+            "Australia RBA 2026: Credit cap cut 0.80% → 0.30%",
+            "Wero: ~57–60M users; Digital Euro: 2027 pilot / 2029 target",
+            "Africa: $1.4T mobile money · 8.46%–8.78% remittance cost · 24 PAPSS central banks"
+          ],
+          "leadersAndOrgs": [
+            "UK PSR",
+            "ECB & EPI (Wero)",
+            "Reserve Bank of Australia",
+            "Afreximbank (PAPSS)",
+            "GSMA & World Bank"
+          ],
+          "countries": [
+            "United Kingdom",
+            "EU",
+            "Australia",
+            "Kenya",
+            "Ethiopia",
+            "Ghana"
+          ]
+        },
+        {
+          "id": "13m-beat-08",
+          "beatNumber": "08",
+          "act": "Act IV · Endgame",
+          "timeRange": "11:30 – 13:00",
+          "durationSec": 90,
+          "title": "The Twist & Outro: Why the Tollbooth Still Wins—For Now",
+          "locationTag": "San Francisco ↔ São Paulo ↔ Mumbai",
+          "originBridge": "Explains why profits keep rising despite global competition and lands the unforgettable final hook.",
+          "narration": [
+            "So with trillions racing onto Pix, UPI, Wero, and M-Pesa—why did Visa and Mastercard’s profits still jump 15% to 18% in 2026?",
+            "Three words: reach, credit, and protection. Pix stops at Brazil’s border; Visa and Mastercard work seamlessly in over two hundred countries. Instant bank apps need cash upfront; Visa and Mastercard power revolving credit. And QR transfers are usually irreversible—whereas Visa and Mastercard sell AI fraud defense and chargeback protection. Value-Added Services already generate $4.1 billion a quarter—41% of Mastercard’s revenue.",
+            "Ryan McInerney and Michael Miebach aren’t fighting for plastic anymore—they are racing to become the security and cross-border glue underneath real-time money itself.",
+            "Global commerce is splitting cleanly in two: America’s private, high-fee, high-reward tollbooth against the world’s free, sovereign public rails. So next time you tap your card for a four-dollar coffee—or watch superpowers clash over a two-dollar coconut in São Paulo—remember: the real war over global money isn’t about what you buy. It’s about who owns the button when you pay."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Mastercard Q3 2026 Value-Added Services: $4.1B (41% of net revenue).",
+            "[FINALE MONTAGE] 4-way split: São Paulo QR · NYC tap terminal · Mumbai market · Frankfurt ECB.",
+            "[FINAL FRAME] Global rail split animation fading to black on the payment chime."
+          ],
+          "keyStats": [
+            "41% of Mastercard Q3 2026 revenue ($4.1B) = Value-Added Services",
+            "200+ countries interoperable vs. domestic sovereign rails",
+            "15%–18% YoY net income growth in 2026"
+          ],
+          "leadersAndOrgs": [
+            "Ryan McInerney (Visa)",
+            "Michael Miebach (Mastercard)",
+            "Pix / UPI / Wero / PAPSS"
+          ],
+          "countries": [
+            "United States",
+            "Brazil",
+            "India",
+            "EU",
+            "Africa"
+          ]
+        }
+      ]
+    },
+    "extendedCut18m": {
+      "metadata": {
+        "workingTitle": "How Two American Companies Tax Almost Every Purchase on Earth (And Why the World Is Fighting Back)",
+        "totalRuntime": "18:00",
+        "estimatedWordCount": 2740,
+        "pacingWpm": "152 WPM (High-Energy Documentary Cadence)",
+        "originFlashpoint": "A R$ 10 ($2.00) coconut water scan on a street corner in São Paulo, Brazil — and why Washington threatened 25% tariffs over it."
+      },
+      "beats": [
+        {
+          "id": "beat-01",
+          "beatNumber": "01",
+          "act": "Act I · Origin & Mechanics",
+          "timeRange": "00:00 – 01:45",
+          "durationSec": 105,
+          "title": "Cold Open: The $2 Coconut That Triggered a U.S. Trade War",
+          "locationTag": "São Paulo, Brazil → Washington, D.C.",
+          "originBridge": "Emerges from one real street transaction in Brazil that sparked a historic U.S. Section 301 trade confrontation.",
+          "narration": [
+            "Picture a humid afternoon on a street corner in São Paulo, Brazil. A woman walks up to a cart, grabs a cold coconut, pulls out her phone, scans a paper QR code taped to the cooler, and taps send. Ten Brazilian reais—roughly two U.S. dollars. Instant. Zero cash. Zero plastic card. And zero fee.",
+            "Now cut five thousand miles north to Washington, D.C. Because in July 2025, that two-dollar scan—and seventy-nine billion more just like it—triggered an official trade investigation by the United States government.",
+            "Not over steel. Not over microchips. Not over cars. Over a free payment app run by the Central Bank of Brazil called Pix. By mid-2026, U.S. Trade Representative Jamieson Greer’s office declared Brazil’s digital payment policies \"unreasonable or discriminatory,\" putting 25% retaliatory tariffs on the table against Brazilian goods.",
+            "Stop and ask yourself: Why on earth would the most powerful government in human history threaten tariffs over how Brazilians buy a coconut? Follow the trail, and you hit two American companies whose logos sit inside almost every wallet on planet Earth—Visa and Mastercard.",
+            "Together, these two U.S. corporations quietly sit in the middle of more than $26 trillion in annual global spending. Outside China and sanctioned Russia, they control an estimated 85% to 90% of general-purpose card purchases across the free world. And for the first time in half a century, a global rebellion is trying to tear down their invisible tollbooth."
+          ],
+          "visualAndMapCues": [
+            "[ARCHIVE / FIELD] Tight 35mm shot: São Paulo street vendor scanning QR code; crisp phone chime SFX.",
+            "[MAP ZOOM] Rapid 3D camera sweep north from São Paulo across the Atlantic to Washington, D.C. USTR headquarters.",
+            "[DOCUMENT OVERLAY] July 2025 USTR Section 301 Federal Register notice + \"25% TARIFF THREAT\" stamp.",
+            "[GRAPHICS] Split screen: Visa & Mastercard network lines radiating across North America, Europe, LatAm, and APAC, fading out over China and Russia."
+          ],
+          "keyStats": [
+            "July 2025 USTR Section 301 launch",
+            "25% proposed U.S. tariff retaliation (2026)",
+            "$26.3T+ combined annual Visa/Mastercard volume",
+            "85%–90%+ card share ex-China & Russia"
+          ],
+          "leadersAndOrgs": [
+            "Amb. Jamieson Greer (USTR)",
+            "Central Bank of Brazil",
+            "President Lula da Silva",
+            "Visa Inc.",
+            "Mastercard Inc."
+          ],
+          "countries": [
+            "Brazil",
+            "United States"
+          ]
+        },
+        {
+          "id": "beat-02",
+          "beatNumber": "02",
+          "act": "Act I · Origin & Mechanics",
+          "timeRange": "01:45 – 03:30",
+          "durationSec": 105,
+          "title": "The $26 Trillion Illusion: How the Tollbooth Actually Works",
+          "locationTag": "Global Network Architecture",
+          "originBridge": "Translates the geopolitical hook into hard corporate numbers and the exact 4-party fee split.",
+          "narration": [
+            "Before you blame your corner coffee shop for raising prices, look at the numbers Visa and Mastercard filed with Wall Street. In fiscal year 2026 alone, Visa processed 281.3 billion transactions worth $15.7 trillion in payments volume—and $18.3 trillion in total volume. That generated $45.9 billion in net revenue and $23.5 billion in pure profit. Its GAAP operating margin? Sixty-one point two percent.",
+            "Right beside it sits Mastercard: $10.6 trillion in gross dollar volume in 2025, $32.8 billion in revenue, a 57.6% operating margin, and over $16.9 billion in trailing twelve-month profit by late 2026. Combined, both companies are valued around $1.35 trillion—yet they employ fewer than 70,000 people between them. Retail giants like Walmart fight tooth and nail for three-percent margins. Visa and Mastercard clear roughly sixty cents on every revenue dollar.",
+            "Wait—here is the twist almost every angry social media video gets wrong. When you swipe a credit card and the store loses 2.35% or 3%, Visa and Mastercard do NOT keep all 3%. They aren’t even banks. They don’t lend you money, and they don’t issue your plastic.",
+            "Instead, they operate a four-party toll road. Every time you tap, roughly 70% to 80% of that swipe fee—called the interchange fee—goes directly to your issuing bank, like Chase or Citi, to fund fraud risk and your 2% cash-back rewards. Visa and Mastercard take the smaller network assessment slice directly.",
+            "So why do merchants blame Visa and Mastercard? Because Visa and Mastercard WRITE the interchange price book. And they compete for banks—not stores—by promising banks higher and higher fees. Economists call it \"reverse competition.\" Every hike means bigger bank rewards, more cards issued, and more volume flowing across Visa and Mastercard’s 60%-margin rails."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Bar comparison: Walmart/Retail operating margin (~3%–7%) vs. Mastercard (57.6%) vs. Visa (61.2%).",
+            "[MOTION GRAPHIC] 4-Party Pipeline: Consumer → Merchant → Acquirer → Visa/MC Switch → Issuing Bank, showing 70–80% Interchange slice vs. Network Assessment slice.",
+            "[HUD COUNTER] Live ticker rolling up to $45.9B Visa FY26 revenue / 34,800 employees ($675K net profit per employee)."
+          ],
+          "keyStats": [
+            "Visa FY26: $15.7T payments vol / $45.9B rev / 61.2% margin / $23.5B net profit / 34,800 staff",
+            "Mastercard FY25: $10.6T GDV / $32.8B rev / 57.6% margin / >$16.9B TTM profit (Q3 26)",
+            "Interchange = ~70%–80% of total ~2.35% U.S. credit card fee"
+          ],
+          "leadersAndOrgs": [
+            "Ryan McInerney (CEO, Visa)",
+            "Michael Miebach (CEO, Mastercard)",
+            "U.S. SEC Filings",
+            "Nilson Report"
+          ],
+          "countries": [
+            "United States",
+            "Global"
+          ]
+        },
+        {
+          "id": "beat-03",
+          "beatNumber": "03",
+          "act": "Act I · Origin & Mechanics",
+          "timeRange": "03:30 – 05:25",
+          "durationSec": 115,
+          "title": "1958 Fresno: How a Chaotic Mail Drop Conquered the Planet",
+          "locationTag": "Fresno, California → London & Paris",
+          "originBridge": "Explains how two American bank cooperatives privatized the global plumbing of retail money.",
+          "narration": [
+            "To understand how two American firms ended up wiring the entire non-communist world, you have to go back to September 1958 in Fresno, California. Bank of America decided to pull off the boldest—and sloppiest—financial experiment of the twentieth century. They mailed 60,000 live, unsolicited BankAmericards to practically every household in Fresno.",
+            "It was total chaos. Delinquency rates exploded. Forgers printed counterfeit plastic. Rival banks refused to join a system controlled by Bank of America. By the late 1960s, the whole thing was bleeding cash and collapsing under its own weight.",
+            "Enter an obscure regional banker named Dee Hock. In 1970, Hock pulled off a masterpiece of corporate architecture: he convinced Bank of America to give up sole ownership and spin the network out into a neutral, member-owned cooperative called National BankAmericard Incorporated—rebranded globally in 1976 with one pronounceable four-letter word: Visa.",
+            "Rival banks panicked and formed their own alliance in 1966—Interbank—which became Master Charge, and later Mastercard. Together, Hock’s Visa and Mastercard solved the ultimate chicken-and-egg problem of global commerce: a tourist from Ohio could land in Paris, Tokyo, or Rio, hand over a piece of plastic, and the merchant got paid even though neither bank knew the other existed.",
+            "For forty years, that global interoperability felt like magic. Until the bills came due—first inside the United States, and then across the rest of the planet."
+          ],
+          "visualAndMapCues": [
+            "[ARCHIVE] 1958 Fresno newspaper clips & vintage BankAmericard ledger desk shots.",
+            "[MAP] Network expansion animation: 1958 Fresno dot → 1970 U.S. banks → 1976 Barclaycard (UK) & Carte Bleue (France) → 200+ territories.",
+            "[PORTRAIT CARD] Dee Hock archival quote & timeline: 1958 → 1970 NBI → 1976 Visa → 2006/2008 IPOs."
+          ],
+          "keyStats": [
+            "1958: 60,000 unsolicited BankAmericards mailed in Fresno",
+            "1970: Dee Hock forms NBI cooperative",
+            "1976: Rebranded globally as Visa; 1966 Interbank → Mastercard",
+            "200+ countries & territories connected"
+          ],
+          "leadersAndOrgs": [
+            "Dee Hock",
+            "Bank of America",
+            "Barclaycard",
+            "Carte Bleue"
+          ],
+          "countries": [
+            "United States",
+            "United Kingdom",
+            "France"
+          ]
+        },
+        {
+          "id": "beat-04",
+          "beatNumber": "04",
+          "act": "Act II · Inside America",
+          "timeRange": "05:25 – 07:35",
+          "durationSec": 130,
+          "title": "Inside America: The $198 Billion Hidden Grocery Tax",
+          "locationTag": "Washington, D.C. & Southern District of New York",
+          "originBridge": "Shows how the U.S. became the most expensive card market on Earth—and the three-front battle inside America.",
+          "narration": [
+            "Here is the irony nobody in Washington likes to say out loud: while America complains about foreign payment apps, Americans themselves pay the highest card swipe fees in the developed world. According to the Nilson Report, U.S. merchants paid a staggering $198.25 billion in card processing fees in 2025 alone—up from $187.2 billion in 2024. Visa and Mastercard credit cards accounted for $118.8 billion of that single-year bill.",
+            "After labor, swipe fees are now the second-highest operating cost for U.S. stores and restaurants. And stores don’t eat that cost—they bake it straight into the price of your eggs, your gas, and your rent. The Merchants Payments Coalition estimates this invisible toll costs the average American family over $1,200 every single year.",
+            "Even wilder is who actually benefits. Researchers at the Federal Reserve Bank of Boston exposed what economists call the \"Reverse Robin Hood\" effect. Because stores charge everyone the same shelf price, low-income Americans paying with cash or debit absorb higher retail prices—yet get zero rewards. Meanwhile, wealthy cardholders collect two-to-five-percent cash back and business-class lounges. Fed-linked economic models estimate this quietly transfers $15 billion to $30 billion every year from lower-tier payers to affluent rewards-card users. Banks push back, arguing rewards track credit scores rather than raw income—but even conservative Washington finally snapped.",
+            "Look at the three-front war erupting inside the United States right now. Front one: on September 24, 2024, the U.S. Department of Justice sued Visa in federal court for monopolizing over 60% of general debit and 65% of online debit—alleging Visa paid tech giants like Apple, PayPal, and Square hundreds of millions not to build rival networks. On June 23, 2025, a federal judge rejected Visa’s motion to throw the case out.",
+            "Front two: after a federal judge rejected a $30 billion merchant settlement in June 2024 as too weak, Visa and Mastercard came back with a massive $38 billion revised deal—yet mega-retailers like Walmart are still fighting it in court. And front three: in January 2026, Democratic Senator Dick Durbin and Republican Senator Roger Marshall reintroduced the Credit Card Competition Act to force big banks to put a competing network on every credit card—and President Donald Trump publicly backed the push to slash swipe fees."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Escalating U.S. Swipe Fees: $172B (2023) → $187.2B (2024) → $198.25B (2025), split into $157.8B Credit / $40.5B Debit.",
+            "[INFOGRAPHIC] \"Reverse Robin Hood\" balance scale: Cash/Debit shoppers paying +2.35% embedded shelf inflation → High-FICO rewards payouts ($15B–$30B transfer).",
+            "[NEWS / COURT TIMELINE] SDNY Courthouse graphic: Sept 24, 2024 DOJ Suit → June 23, 2025 Dismissal Denied → Jan 2026 Durbin-Marshall CCCA + Trump support."
+          ],
+          "keyStats": [
+            "$198.25B total U.S. swipe fees in 2025 (+5.9% YoY)",
+            "$118.8B Visa & MC credit card fees alone in 2025",
+            ">$1,200/yr cost per average U.S. household",
+            "$15B–$30B estimated regressive transfer",
+            "60%+ / 65%+ alleged Visa debit monopoly (DOJ)",
+            "$30B rejected → $38B revised merchant settlement"
+          ],
+          "leadersAndOrgs": [
+            "U.S. Department of Justice",
+            "Federal Reserve Bank of Boston",
+            "Sen. Dick Durbin (D-IL)",
+            "Sen. Roger Marshall (R-KS)",
+            "President Donald Trump",
+            "Merchants Payments Coalition",
+            "Apple / PayPal / Square / Walmart"
+          ],
+          "countries": [
+            "United States"
+          ]
+        },
+        {
+          "id": "beat-05",
+          "beatNumber": "05",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "07:35 – 09:20",
+          "durationSec": 105,
+          "title": "March 2022: The Night a Nation’s Cards Went Dark",
+          "locationTag": "Moscow, Russia → Beijing, China",
+          "originBridge": "Demonstrates the national-security shock that convinced every major capital to build independent payment rails.",
+          "narration": [
+            "If America’s fight with Visa and Mastercard is about grocery prices, the rest of the world’s fight is about national survival. Every foreign central bank learned a brutal lesson in March 2022.",
+            "Days after Russia invaded Ukraine, Washington unleashed financial sanctions—and Visa and Mastercard suspended all Russian operations. Overnight, Russians standing at airport counters from Dubai to Thailand watched their bank cards decline. If your economy runs on American private rails, a phone call in Washington can switch your citizens off.",
+            "Moscow didn’t completely freeze domestically only because—after 2014 sanctions—the Central Bank of Russia had built NSPK and its sovereign card network, Mir. After Visa and Mastercard walked out, Mir surged to nearly 100% of domestic Russian card transactions. Yet abroad, secondary sanctions still block Mir almost everywhere outside Russia and a few aligned corridors.",
+            "Meanwhile, Beijing had watched from the sidelines years earlier and built an airtight fortress. China UnionPay is the second-largest card network on Earth by purchase count—handling roughly 40% of global debit volume historically—paired with Alipay and WeChat Pay QR wallets. For decades, Visa was locked out of solo domestic yuan clearing. Only in May 2024 did Mastercard finally begin clearing domestic RMB transactions—and only through a mandatory joint venture with state-backed NetsUnion.",
+            "The lesson echoed across every ministry of finance from Brasília to New Delhi to Frankfurt: relying on foreign plastic is a strategic vulnerability. And the smartest nations decided not to build another card network—they decided to kill the card altogether."
+          ],
+          "visualAndMapCues": [
+            "[MAP] Flash animation March 2022: Russian outbound card rails snapping red; domestic NSPK / Mir loop staying lit inside Russia.",
+            "[CHART] Nilson Report Global Purchase Share (828.1B txs): Visa (40.76%), China UnionPay (#2), Mastercard (#3) = ~97% combined.",
+            "[ARCHIVE] Beijing PBOC approval graphic: May 2024 Mastercard NetsUnion joint venture."
+          ],
+          "keyStats": [
+            "March 2022: Visa & MC suspend Russia operations",
+            "~100% domestic card transactions moved to Mir",
+            "828.10B global card purchases in 2025; Top 3 = ~97%",
+            "May 2024: Mastercard NetsUnion JV begins domestic RMB clearing"
+          ],
+          "leadersAndOrgs": [
+            "Central Bank of Russia (NSPK / Mir)",
+            "People’s Bank of China (PBOC)",
+            "China UnionPay",
+            "NetsUnion Clearing Corp.",
+            "Alipay & WeChat Pay"
+          ],
+          "countries": [
+            "Russia",
+            "China",
+            "Ukraine",
+            "United States"
+          ]
+        },
+        {
+          "id": "beat-06",
+          "beatNumber": "06",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "09:20 – 11:30",
+          "durationSec": 130,
+          "title": "India’s Revolution: 241 Billion Transactions at Zero Percent Fee",
+          "locationTag": "Mumbai & New Delhi, India → 10+ Countries",
+          "originBridge": "Reveals how India used zero-fee digital public infrastructure to build the world’s largest real-time payment engine.",
+          "narration": [
+            "Look at India. Ten years ago, India was a cash-heavy economy with fewer than ten million card-swipe terminals—meaning Visa and Mastercard only reached an affluent urban sliver. Instead of subsidizing expensive American terminals, India’s central bank—the RBI—and a non-profit umbrella led by CEO Dilip Asbe called NPCI built a public digital highway in 2016: the Unified Payments Interface, or UPI.",
+            "Here is how India broke the rules: the government mandated a zero-percent merchant fee—zero MDR—on UPI merchant scans and India’s domestic RuPay debit cards. Suddenly, a tea vendor in Mumbai or a rickshaw driver in Jaipur could tape a laminated QR code to their cart and get paid straight into their bank account in two seconds for free.",
+            "The scale is almost impossible to picture. In fiscal year 2025–2026 alone, UPI processed over 241.6 billion transactions worth 314 lakh crore rupees—more than 3.3 trillion U.S. dollars. In October 2026 alone, India logged 25.47 billion transactions in a single month—over 800 million payments every single day across more than 750 live banks.",
+            "Then in 2022, India’s central bank dropped the coup de grâce on credit cards. It allowed RuPay credit cards—and ONLY RuPay, not Visa or Mastercard—to link directly to those 50-million-plus UPI merchant QR codes. In four years, RuPay jumped from roughly 3% of India’s credit card market to 16% to 18%—and captured nearly 40% of all new credit cards issued.",
+            "Visa still leads India’s high-spending premium travel cards—around 43.5% of general-purpose credit card billing—because big banks love those rewards margins. But India isn’t stopping at its borders: NPCI has already taken UPI live across 10 to 12 countries, from Singapore and the UAE to France and Greece. The USTR’s own trade reports now list India’s zero-MDR rules and RuPay push as barriers hurting U.S. payment giants."
+          ],
+          "visualAndMapCues": [
+            "[B-ROLL] Street vendor QR scan in India (using generated QR market documentary photo) + rapid transaction counter climbing past 241.6B.",
+            "[CHART] India Terminal Gap: <10M Card POS Terminals vs. 50M+ UPI QR Merchants.",
+            "[BAR SHIFT] RuPay credit card market share climbing 3% → 16–18% active / ~40% of new issuances.",
+            "[MAP] Arcs radiating from Mumbai to UAE, Singapore, France, Mauritius, Sri Lanka, Nepal, Bhutan, Qatar, Cambodia, and Greece."
+          ],
+          "keyStats": [
+            "FY25–26 UPI: 241.6B txs / ₹314 lakh crore (~$3.3T–$3.6T USD)",
+            "Oct 2026 peak: 25.47B txs / ₹31.53T (~$335B) in one month",
+            "0% mandated MDR on UPI & RuPay debit",
+            "RuPay credit share: ~3% → 16%–18% (~40% new cards)",
+            "10–12 countries live with UPI internationally"
+          ],
+          "leadersAndOrgs": [
+            "Dilip Asbe (MD & CEO, NPCI)",
+            "Reserve Bank of India (RBI)",
+            "NPCI International (NIPL)",
+            "RuPay"
+          ],
+          "countries": [
+            "India",
+            "UAE",
+            "Singapore",
+            "France",
+            "Greece",
+            "Sri Lanka",
+            "Nepal",
+            "Mauritius"
+          ]
+        },
+        {
+          "id": "beat-07",
+          "beatNumber": "07",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "11:30 – 13:20",
+          "durationSec": 110,
+          "title": "Back to Brazil: Why Washington Put Tariffs on a Free App",
+          "locationTag": "Brasília, Brazil ↔ Washington, D.C.",
+          "originBridge": "Circles directly back to our São Paulo opening—exposing the stark contradiction in U.S. trade vs. domestic policy.",
+          "narration": [
+            "Which brings us right back to that street corner in São Paulo where this story began. In November 2020, Brazil’s Central Bank Governor Roberto Campos Neto looked at India’s playbook and went one step further: he didn’t ask banks to join Pix—he ORDERED every major bank in Brazil to integrate it.",
+            "The result was the fastest financial adoption in modern history. More than 90% of Brazilian adults—170 to 180 million people—now use Pix. In 2025 alone, Pix moved 79.8 billion transactions worth 35.4 trillion reais—roughly $6.74 trillion U.S. dollars. In the first half of 2026, out of nearly 80 billion payments across all methods in Brazil, Pix alone captured 55.2%, beating credit and debit cards in Brazilian e-commerce.",
+            "When Gabriel Galípolo took over as Central Bank Governor and rolled out recurring billing via Pix Automático and contactless tap-to-pay, U.S. payment lobbies sounded the alarm. In July 2025, Washington opened a Section 301 investigation attacking the Central Bank of Brazil for being both the referee and the player—and by mid-2026, threatened 25% tariffs on Brazilian exports.",
+            "President Lula’s government and Brazilian officials fired back, comparing Washington’s attack on Pix to attacking public water pipes or sanitation. And notice the breathtaking contradiction sitting right in Washington, D.C.: at home, the U.S. Justice Department is suing Visa as an illegal monopoly and President Trump backed legislation to slash swipe fees. Yet abroad, the same U.S. government is threatening tariffs against Brazil for building a free public alternative that actually solved the problem."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Brazil H1 2026 Payment Split: Pix capturing 55.2% of 79.7B total transactions (R$ 71.9T ecosystem).",
+            "[SPLIT SCREEN CONTRAST] Left: DOJ & Congress attacking Visa/MC swipe fees in Washington. Right: USTR Section 301 threatening 25% tariffs over Brazil’s Pix.",
+            "[PORTRAIT OVERLAY] Roberto Campos Neto → Gabriel Galípolo & President Luiz Inácio Lula da Silva."
+          ],
+          "keyStats": [
+            "2025 Pix: 79.8B txs / R$ 35.4T (~$6.74T USD)",
+            "H1 2026: 55.2% of all Brazilian payment transactions",
+            ">90% Brazilian adult adoption (~170–180M users)",
+            "July 2025 USTR Section 301 → Mid-2026 25% tariff threat"
+          ],
+          "leadersAndOrgs": [
+            "Roberto Campos Neto",
+            "Gabriel Galípolo",
+            "President Lula da Silva",
+            "Central Bank of Brazil",
+            "USTR (Jamieson Greer)"
+          ],
+          "countries": [
+            "Brazil",
+            "United States"
+          ]
+        },
+        {
+          "id": "beat-08",
+          "beatNumber": "08",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "13:20 – 15:10",
+          "durationSec": 110,
+          "title": "Europe, Brexit & Australia: When Fee Caps Aren’t Enough",
+          "locationTag": "Brussels, Frankfurt, London & Sydney",
+          "originBridge": "Shows what happened when Western allies tried regulating Visa/Mastercard—and why Europe is now building Wero and the Digital Euro.",
+          "narration": [
+            "Now wait: you might think, \"Why didn’t America just cap credit card fees at 0.3% like Europe did?\" Well—look at what happened in Europe and the UK when regulators tried.",
+            "In 2015, the European Union capped bank interchange fees at 0.2% for debit and 0.3% for credit. Immediately, retail fees fell across Europe. Case closed, right? Not even close. Visa and Mastercard simply hiked their *own* uncapped scheme and processing fees. The UK’s Payment Systems Regulator—the PSR—conducted a massive audit and revealed that between 2017 and 2023, Visa and Mastercard raised core UK scheme fees by at least 25% in real terms, squeezing British businesses for an extra £170 million a year.",
+            "Even crazier: the moment Brexit pulled the UK out of EU fee caps, Visa and Mastercard hiked cross-border online fees between Britain and Europe five-fold—from 0.2% to 1.15% on debit, and from 0.3% to 1.5% on credit—costing UK merchants another £150 to £200 million annually until the UK High Court stepped in in January 2026 to back the regulator’s cap powers.",
+            "Australia saw the same pattern and dropped the hammer in 2026: the Reserve Bank of Australia slashed its consumer credit interchange cap from 0.80% down to 0.30%. Meanwhile, continental Europe realized caps alone never break a duopoly—so sixteen major European banks launched Wero over SEPA instant rails, absorbing systems like iDEAL and scaling to roughly 57 to 60 million users by 2026. Behind it, the European Central Bank wrapped up preparation in October 2025 and locked in a December 2026 political deal for the Digital Euro—targeting a 2027 pilot and a 2029 launch explicitly to end Europe’s reliance on American card schemes."
+          ],
+          "visualAndMapCues": [
+            "[MAP + ZOOM] London → Brussels → Frankfurt → Sydney.",
+            "[STEP CHART] UK–EU Online Fee Jump Post-Brexit: Debit 0.20% → 1.15% (5.75×); Credit 0.30% → 1.50% (5×).",
+            "[TIMELINE] EU 2015 IFR → UK PSR MR22/1.10 (+25% real scheme hike) → Jan 2026 High Court → Wero (57–60M users) → Dec 2026 Digital Euro Deal (2027 Pilot / 2029 Launch)."
+          ],
+          "keyStats": [
+            "EU IFR Caps: 0.20% Debit / 0.30% Credit",
+            "UK PSR: ≥25% real scheme-fee jump (+£170M/yr)",
+            "Brexit UK–EU Online Hike: 1.15% Debit / 1.50% Credit (£150M–£200M/yr)",
+            "Wero: ~57M–60M users; Digital Euro: Dec 2026 deal (2027 pilot)",
+            "Australia RBA (2026): Consumer credit cap cut 0.80% → 0.30%"
+          ],
+          "leadersAndOrgs": [
+            "European Central Bank (ECB)",
+            "European Payments Initiative (Wero)",
+            "UK Payment Systems Regulator (PSR)",
+            "UK High Court",
+            "Reserve Bank of Australia (RBA)"
+          ],
+          "countries": [
+            "United Kingdom",
+            "Germany",
+            "France",
+            "Netherlands",
+            "Belgium",
+            "Australia"
+          ]
+        },
+        {
+          "id": "beat-09",
+          "beatNumber": "09",
+          "act": "Act III · Global Rebellion",
+          "timeRange": "15:10 – 16:45",
+          "durationSec": 95,
+          "title": "Africa’s Leapfrog: $1.4 Trillion Without Plastic",
+          "locationTag": "Nairobi, Kenya → Addis Ababa, Ethiopia → Cairo",
+          "originBridge": "Explores how Sub-Saharan Africa bypassed plastic cards via mobile money—and is now cutting out New York/London cross-border tolls.",
+          "narration": [
+            "And then there is the continent that skipped Visa and Mastercard’s plastic era almost completely: Africa.",
+            "According to the GSMA’s 2026 Mobile Money report, mobile money crossed $2 trillion globally in 2025—and Sub-Saharan Africa alone accounted for $1.4 trillion, roughly two-thirds of the entire planet’s volume, powered by 347 million active accounts on systems like Kenya’s M-Pesa.",
+            "Yet Africa still gets hit with the worst payment tax on Earth when money crosses borders. World Bank data shows Sub-Saharan Africa remains the most expensive region in the world for remittances—averaging 8.46% to 8.78% to send two hundred dollars, compared to 6.36% globally and a UN goal of 3%. Historically, if a trader in Kenya wanted to pay a supplier in Ghana, the money had to bounce through correspondent banks in New York or London in U.S. dollars first.",
+            "Now Afreximbank and the African Union are wiring together PAPSS—the Pan-African Payment and Settlement System. By late 2026, PAPSS connected 24 central banks across more than 31 countries—including new additions like the National Bank of Ethiopia—letting African nations settle trade directly in local currencies in seconds, bypassing Western correspondent tolls."
+          ],
+          "visualAndMapCues": [
+            "[MAP] Old route arc: Nairobi → New York/London → Accra (8.46%–8.78% toll / days) snapping into direct local PAPSS link across 24 central banks.",
+            "[DONUT / PIE] Global Mobile Money ($2T in 2025): Sub-Saharan Africa = $1.4T (~67%+)."
+          ],
+          "keyStats": [
+            "Sub-Saharan Mobile Money: $1.4T of $2T global (GSMA 2025)",
+            "347M 30-day active accounts (~60% global)",
+            "World Bank Remittance Cost: 8.46%–8.78% (vs 6.36% global / 3% UN target)",
+            "PAPSS: 24 Central Banks / 31+ Countries"
+          ],
+          "leadersAndOrgs": [
+            "Afreximbank",
+            "African Union (AfCFTA)",
+            "PAPSS",
+            "National Bank of Ethiopia",
+            "Safaricom (M-Pesa)",
+            "GSMA",
+            "World Bank"
+          ],
+          "countries": [
+            "Kenya",
+            "Ghana",
+            "Ethiopia",
+            "Nigeria",
+            "Tanzania",
+            "Egypt"
+          ]
+        },
+        {
+          "id": "beat-10",
+          "beatNumber": "10",
+          "act": "Act IV · Endgame",
+          "timeRange": "16:45 – 18:00",
+          "durationSec": 75,
+          "title": "The Twist & Outro: Why the Duopoly Still Rules—For Now",
+          "locationTag": "Global Split Screen · São Paulo ↔ San Francisco ↔ Mumbai",
+          "originBridge": "Delivers an intellectually honest steelman reality check and lands the cinematic closing argument back on that $2 coconut.",
+          "narration": [
+            "So with India moving $3.3 trillion on UPI, Brazil moving $6.7 trillion on Pix, Europe building Wero, and Africa wiring PAPSS—why are Visa and Mastercard’s profits STILL growing 15% to 18% a year?",
+            "Three reasons. First: global reach. Pix stops at Brazil’s border; Visa and Mastercard work instantly in over two hundred countries. Second: credit. Instant bank apps require cash in your checking account; Visa and Mastercard power the credit float and rewards that drive higher consumer spending. And third: protection. Instant QR transfers are usually irreversible—whereas Visa and Mastercard bundle AI fraud scoring, cybersecurity, and chargebacks. In fact, \"Value-Added Services\" like fraud AI and data analytics now make up 41% of Mastercard’s revenue—$4.1 billion in a single quarter.",
+            "Ryan McInerney and Michael Miebach aren’t standing still. They are quietly transforming Visa and Mastercard from plastic card companies into the security and cross-border glue sitting *underneath* real-time money.",
+            "The world of money is splitting into two camps: America’s private, high-fee, high-reward tollbooth versus the world’s free, sovereign public rails. And the next time you tap your card for a four-dollar coffee—or watch Washington slap tariffs over a two-dollar coconut in São Paulo—remember: the biggest battle in the global economy isn’t over what you buy. It’s over who owns the button when you pay."
+          ],
+          "visualAndMapCues": [
+            "[CHART] Mastercard Q3 2026 Value-Added Services: $4.1B (41% of net revenue, +19% YoY).",
+            "[SPLIT SCREEN FINALE] 4-quadrant montage: São Paulo QR scan · New York tap terminal · Mumbai UPI vendor · Frankfurt ECB tower.",
+            "[FINAL FRAME] Return to the glowing global map; network lines split cleanly into private blue/gold rails and sovereign green/white rails. Fade to black."
+          ],
+          "keyStats": [
+            "41% of Mastercard Q3 2026 net revenue ($4.1B) = Value-Added Services",
+            "200+ countries & territories interoperable",
+            "15%–18% profit growth maintained in 2026"
+          ],
+          "leadersAndOrgs": [
+            "Ryan McInerney (Visa)",
+            "Michael Miebach (Mastercard)",
+            "UPI / Pix / Wero / PAPSS"
+          ],
+          "countries": [
+            "United States",
+            "Brazil",
+            "India",
+            "EU",
+            "Africa"
+          ]
+        }
+      ]
+    },
+    "research": {
+      "corporateMetrics": [
+        {
+          "metric": "Annual Payments / Gross Dollar Volume",
+          "visaValue": "$15.7T (FY26) · Total Vol $18.3T",
+          "mastercardValue": "$10.6T (FY25) · +7% GDV in Q3 26",
+          "notes": "Combined annual card volume exceeds $26.3 trillion globally."
+        },
+        {
+          "metric": "Net Revenue",
+          "visaValue": "$45.90B (FY26, +15% YoY)",
+          "mastercardValue": "$32.8B (FY25) · $9.8B Q3 26 (+14%)",
+          "notes": "Annualized duopoly revenue run-rate exceeds $85B in late 2026."
+        },
+        {
+          "metric": "GAAP Operating Margin",
+          "visaValue": "~61.2% ($28.11B Op. Income)",
+          "mastercardValue": "57.6% (FY25) · 55.8% Q4 25",
+          "notes": "Compare against 3%–7% typical retail margins at Walmart or Amazon Retail."
+        },
+        {
+          "metric": "Net Income",
+          "visaValue": "$23.5B (FY26, +17% YoY)",
+          "mastercardValue": "$14.97B (FY25) · >$16.9B TTM (Q3 26)",
+          "notes": "Over $40.4B in combined annual net profit."
+        },
+        {
+          "metric": "Processed Transactions",
+          "visaValue": "281.3B (FY26) · 257.5B (FY25)",
+          "mastercardValue": "+10% YoY switched tx growth",
+          "notes": "Visa holds 40.76% of all 828.10B global card purchases (Nilson 2025)."
+        },
+        {
+          "metric": "Global Headcount",
+          "visaValue": "34,800 full-time (FY26)",
+          "mastercardValue": "~33,000–35,000 employees",
+          "notes": "Visa generates ~$1.32M revenue and ~$675K net profit per employee."
+        },
+        {
+          "metric": "Market Capitalization (Late 2026)",
+          "visaValue": "~$755B – $797B",
+          "mastercardValue": "~$575B – $580B",
+          "notes": "Combined valuation ~$1.33T–$1.38T."
+        }
+      ],
+      "regionIntelligence": [
+        {
+          "id": "usa",
+          "name": "United States",
+          "countryOrBloc": "North America · Domestic Epicenter",
+          "coordinates": {
+            "x": 225,
+            "y": 185
+          },
+          "beatId": "beat-04",
+          "beatLabel": "Beat 04 · 05:25",
+          "headlineMetric": "$198.25B Swipe Fees (2025)",
+          "rivalSystem": "DOJ Antitrust Suit · $38B Settlement · CCCA Bill",
+          "interchangeRule": "Credit uncapped (~2.35%–2.36% avg); Big-bank debit capped (21¢ + 0.05%)",
+          "economicIssue": "Highest retail card fees in the developed world cost the average U.S. family >$1,200/year and trigger an estimated $15B–$30B \"reverse Robin Hood\" transfer from cash/debit shoppers to premium rewards cardholders.",
+          "leadersAndOrgs": [
+            "U.S. Department of Justice (DOJ)",
+            "Sen. Dick Durbin (D-IL) & Sen. Roger Marshall (R-KS)",
+            "President Donald Trump",
+            "Amb. Jamieson Greer (USTR)",
+            "Ryan McInerney (CEO, Visa) & Michael Miebach (CEO, Mastercard)",
+            "Merchants Payments Coalition"
+          ],
+          "verifiedStats": [
+            {
+              "label": "Total U.S. Swipe Fees (2025)",
+              "value": "$198.25B (+5.9% YoY)",
+              "source": "Nilson Report / MPC"
+            },
+            {
+              "label": "Visa & MC Credit Fees Alone (2025)",
+              "value": "$118.8B",
+              "source": "Nilson Report"
+            },
+            {
+              "label": "Estimated Household Cost",
+              "value": ">$1,200 / yr ($1,800–$2,100 CMSPI)",
+              "source": "MPC / CMSPI"
+            },
+            {
+              "label": "DOJ Alleged Visa Debit Share",
+              "value": "60%+ general / 65%+ online",
+              "source": "U.S. v. Visa (SDNY)"
+            }
+          ]
+        },
+        {
+          "id": "brazil",
+          "name": "Brazil",
+          "countryOrBloc": "Latin America · Flashpoint Origin",
+          "coordinates": {
+            "x": 332,
+            "y": 315
+          },
+          "beatId": "beat-07",
+          "beatLabel": "Beat 07 · 11:30",
+          "headlineMetric": "R$ 35.4T ($6.74T) via Pix (2025)",
+          "rivalSystem": "Pix (Central Bank of Brazil) vs. USTR Section 301",
+          "interchangeRule": "0% P2P fee; ultra-low instant QR merchant settlement",
+          "economicIssue": "Pix captured 55.2% of all Brazilian payments in H1 2026 and eclipsed credit cards in e-commerce—prompting a July 2025 USTR Section 301 probe and 25% tariff threats in mid-2026.",
+          "leadersAndOrgs": [
+            "President Luiz Inácio Lula da Silva",
+            "Gabriel Galípolo (Governor, Central Bank of Brazil)",
+            "Roberto Campos Neto (Former BCB Governor, Pix architect)",
+            "Office of the U.S. Trade Representative (USTR)"
+          ],
+          "verifiedStats": [
+            {
+              "label": "2025 Pix Volume",
+              "value": "79.8B txs / R$ 35.4T (~$6.74T)",
+              "source": "Central Bank of Brazil"
+            },
+            {
+              "label": "H1 2026 Share of All Payments",
+              "value": "55.2% of tx count (79.7B total)",
+              "source": "Central Bank of Brazil"
+            },
+            {
+              "label": "Adult Adoption Rate",
+              "value": ">90% of adults (~170–180M users)",
+              "source": "Central Bank of Brazil"
+            },
+            {
+              "label": "USTR Section 301 Tariff Threat",
+              "value": "25% retaliatory duties (2026)",
+              "source": "USTR Determination"
+            }
+          ]
+        },
+        {
+          "id": "europe",
+          "name": "Europe & UK",
+          "countryOrBloc": "EU EEA & United Kingdom",
+          "coordinates": {
+            "x": 505,
+            "y": 145
+          },
+          "beatId": "beat-08",
+          "beatLabel": "Beat 08 · 13:20",
+          "headlineMetric": "57–60M Wero Users · +25% UK Scheme Hike",
+          "rivalSystem": "Wero (EPI) · Digital Euro (ECB) · UK PSR Audits",
+          "interchangeRule": "0.2% Debit / 0.3% Credit domestic; UK–EU jumped to 1.15% / 1.50%",
+          "economicIssue": "When EU/UK capped bank interchange, Visa and Mastercard raised uncapped scheme fees by 25%+ in real terms (£170M/yr UK impact) and hiked post-Brexit cross-border online fees 5-fold.",
+          "leadersAndOrgs": [
+            "European Central Bank (ECB)",
+            "European Payments Initiative (EPI / Wero)",
+            "UK Payment Systems Regulator (PSR)",
+            "UK High Court & Competition Appeal Tribunal"
+          ],
+          "verifiedStats": [
+            {
+              "label": "EU / UK Domestic Caps",
+              "value": "0.20% Debit / 0.30% Credit",
+              "source": "EU IFR 2015/751"
+            },
+            {
+              "label": "UK Scheme Fee Real Increase",
+              "value": "≥25% (2017–2023) · +£170M/yr",
+              "source": "UK PSR MR22/1.10"
+            },
+            {
+              "label": "Post-Brexit UK–EU Card-Not-Present",
+              "value": "1.15% Debit / 1.50% Credit",
+              "source": "UK Parliament / PSR"
+            },
+            {
+              "label": "Wero Registered Users (2026)",
+              "value": "~57M – 60M users",
+              "source": "EPI / Industry Reports"
+            }
+          ]
+        },
+        {
+          "id": "russia",
+          "name": "Russia",
+          "countryOrBloc": "Eurasia · Forced Decoupling",
+          "coordinates": {
+            "x": 640,
+            "y": 120
+          },
+          "beatId": "beat-05",
+          "beatLabel": "Beat 05 · 07:35",
+          "headlineMetric": "~100% Domestic Share on Mir",
+          "rivalSystem": "Mir / National Payment Card System (NSPK)",
+          "interchangeRule": "State-operated domestic clearing (Bank of Russia)",
+          "economicIssue": "After Visa and Mastercard halted Russian operations in March 2022, domestic cards kept working via NSPK/Mir—demonstrating both sovereign resilience and the weaponization of card rails abroad.",
+          "leadersAndOrgs": [
+            "Central Bank of Russia",
+            "National Payment Card System (NSPK / Mir)",
+            "U.S. Treasury / OFAC Sanctions"
+          ],
+          "verifiedStats": [
+            {
+              "label": "Visa & MC Suspension Date",
+              "value": "March 2022",
+              "source": "Corporate Disclosures"
+            },
+            {
+              "label": "Mir Domestic Card Share",
+              "value": "~100% of domestic card tx",
+              "source": "Central Bank / Industry"
+            },
+            {
+              "label": "Global Acceptance",
+              "value": "Blocked outside select corridors",
+              "source": "Secondary Sanctions"
+            }
+          ]
+        },
+        {
+          "id": "india",
+          "name": "India",
+          "countryOrBloc": "South Asia · DPI Superpower",
+          "coordinates": {
+            "x": 695,
+            "y": 225
+          },
+          "beatId": "beat-06",
+          "beatLabel": "Beat 06 · 09:20",
+          "headlineMetric": "241.6B Txs / ₹314T ($3.3T+) via UPI",
+          "rivalSystem": "UPI & RuPay (NPCI / Reserve Bank of India)",
+          "interchangeRule": "0% Mandatory MDR on UPI P2M and RuPay Debit",
+          "economicIssue": "India unlocked 50M+ QR merchants (vs <10M card POS terminals) at 0% fee and linked RuPay credit cards exclusively to UPI QR codes—pushing RuPay to ~40% of new credit card issuances.",
+          "leadersAndOrgs": [
+            "Dilip Asbe (MD & CEO, NPCI)",
+            "Reserve Bank of India (RBI)",
+            "NPCI International Payments Ltd. (NIPL)"
+          ],
+          "verifiedStats": [
+            {
+              "label": "FY 2025–26 UPI Volume",
+              "value": "241.6B txs / ₹314 lakh crore",
+              "source": "NPCI / PIB Gov. of India"
+            },
+            {
+              "label": "October 2026 Monthly Record",
+              "value": "25.47B txs / ₹31.53T (~$335B)",
+              "source": "NPCI"
+            },
+            {
+              "label": "RuPay Active Credit Card Share",
+              "value": "16%–18% (~40% new issuance)",
+              "source": "Industry / RBI Data"
+            },
+            {
+              "label": "International Countries Live",
+              "value": "10–12 countries (20+ MoUs)",
+              "source": "NPCI International"
+            }
+          ]
+        },
+        {
+          "id": "china",
+          "name": "China",
+          "countryOrBloc": "East Asia · The Walled Fortress",
+          "coordinates": {
+            "x": 765,
+            "y": 185
+          },
+          "beatId": "beat-05",
+          "beatLabel": "Beat 05 · 07:35",
+          "headlineMetric": "UnionPay #2 Globally (~40%+ Global Debit)",
+          "rivalSystem": "China UnionPay · Alipay · WeChat Pay · NetsUnion",
+          "interchangeRule": "State-regulated domestic RMB clearing & wallet duopoly",
+          "economicIssue": "China built an airtight domestic payments perimeter. Only in May 2024 did Mastercard begin domestic RMB clearing—and only through a mandatory local joint venture with state-backed NetsUnion.",
+          "leadersAndOrgs": [
+            "People’s Bank of China (PBOC)",
+            "China UnionPay & NetsUnion Clearing Corp. (NUCC)",
+            "Mastercard NetsUnion JV (Beijing)"
+          ],
+          "verifiedStats": [
+            {
+              "label": "Global Card Share (Top 3)",
+              "value": "Visa + UnionPay + MC = ~97%",
+              "source": "Nilson Report Issue 1310"
+            },
+            {
+              "label": "Mastercard NetsUnion Live Date",
+              "value": "May 2024 (approved Nov 2023)",
+              "source": "Mastercard / PBOC"
+            },
+            {
+              "label": "Visa Solo Domestic Clearing",
+              "value": "Not yet operational",
+              "source": "PBOC Regulatory Filings"
+            }
+          ]
+        },
+        {
+          "id": "africa",
+          "name": "Sub-Saharan Africa",
+          "countryOrBloc": "Africa · Mobile Leapfrog & PAPSS",
+          "coordinates": {
+            "x": 525,
+            "y": 295
+          },
+          "beatId": "beat-09",
+          "beatLabel": "Beat 09 · 15:10",
+          "headlineMetric": "$1.4T Mobile Money · 24 Central Banks on PAPSS",
+          "rivalSystem": "M-Pesa / Mobile Money · Afreximbank PAPSS",
+          "interchangeRule": "Mobile wallets skip plastic; cross-border remittances avg 8.46%–8.78%",
+          "economicIssue": "Sub-Saharan Africa generates two-thirds of all mobile money value globally ($1.4T of $2T in 2025) yet suffers the world’s highest remittance fees—driving 24 central banks into PAPSS to stop routing local trade through New York or London.",
+          "leadersAndOrgs": [
+            "Afreximbank & African Union (PAPSS)",
+            "National Bank of Ethiopia & 23 Partner Central Banks",
+            "GSMA Mobile Money Industry",
+            "Safaricom / Vodacom (M-Pesa)"
+          ],
+          "verifiedStats": [
+            {
+              "label": "2025 Sub-Saharan Mobile Money",
+              "value": "$1.4T (67%+ of $2T global)",
+              "source": "GSMA 2026 Report"
+            },
+            {
+              "label": "30-Day Active Accounts",
+              "value": "347M (~60% of global total)",
+              "source": "GSMA 2026 Report"
+            },
+            {
+              "label": "Avg Cost to Send $200 Remittance",
+              "value": "8.46%–8.78% (vs 6.36% global)",
+              "source": "World Bank RPW"
+            },
+            {
+              "label": "PAPSS Sovereign Network",
+              "value": "24 Central Banks / 31+ Countries",
+              "source": "Afreximbank / PAPSS"
+            }
+          ]
+        },
+        {
+          "id": "australia",
+          "name": "Australia",
+          "countryOrBloc": "Oceania · Regulatory Convergence",
+          "coordinates": {
+            "x": 830,
+            "y": 345
+          },
+          "beatId": "beat-08",
+          "beatLabel": "Beat 08 · 13:20",
+          "headlineMetric": "Credit Cap Cut 0.80% → 0.30% (2026)",
+          "rivalSystem": "Reserve Bank of Australia (RBA) & eftpos",
+          "interchangeRule": "Consumer credit cap slashed from 0.80% to 0.30% in 2026",
+          "economicIssue": "Australia pioneered card fee caps two decades ago—and in 2026 doubled down by slashing consumer credit caps by over 60% to European levels while capping foreign-issued card fees and banning consumer surcharges.",
+          "leadersAndOrgs": [
+            "Reserve Bank of Australia (RBA)",
+            "Australian Payments Plus (eftpos)"
+          ],
+          "verifiedStats": [
+            {
+              "label": "2026 Consumer Credit Cap",
+              "value": "0.30% (down from 0.80%)",
+              "source": "RBA Review of Retail Payments"
+            },
+            {
+              "label": "Commercial Credit Cap",
+              "value": "0.80%",
+              "source": "RBA 2026 Framework"
+            },
+            {
+              "label": "Foreign Card Rules",
+              "value": "New cross-border caps enacted",
+              "source": "RBA"
+            }
+          ]
+        }
+      ],
+      "leadersAndOrgs": [
+        {
+          "name": "Dee Hock",
+          "role": "Founder & Architect of Visa (NBI, 1970)",
+          "countryOrHQ": "United States",
+          "beatRef": "Beat 03",
+          "significance": "Turned Bank of America’s chaotic 1958 Fresno BankAmericard experiment into a bank-owned cooperative clearing machine."
+        },
+        {
+          "name": "Ryan McInerney & Michael Miebach",
+          "role": "CEOs of Visa Inc. and Mastercard Inc.",
+          "countryOrHQ": "San Francisco & Purchase, NY (USA)",
+          "beatRef": "Beat 02 · Beat 10",
+          "significance": "Command ~$85B+ combined revenue run-rate while pivoting 41% of Mastercard revenue toward Value-Added Services & lobbying against state-backed rails."
+        },
+        {
+          "name": "Ambassador Jamieson Greer (USTR)",
+          "role": "U.S. Trade Representative",
+          "countryOrHQ": "Washington, D.C. (USA)",
+          "beatRef": "Beat 01 · Beat 07",
+          "significance": "Launched the July 2025 Section 301 investigation into Brazil’s Pix, culminating in 2026 determinations and 25% tariff threats."
+        },
+        {
+          "name": "Luiz Inácio Lula da Silva & Gabriel Galípolo",
+          "role": "President of Brazil & Governor, Central Bank of Brazil",
+          "countryOrHQ": "Brasília, Brazil",
+          "beatRef": "Beat 01 · Beat 07",
+          "significance": "Defended Pix (R$ 35.4T in 2025; 55.2% of H1 2026 payments) as sovereign public infrastructure against U.S. tariff pressure."
+        },
+        {
+          "name": "Roberto Campos Neto",
+          "role": "Former Governor, Central Bank of Brazil",
+          "countryOrHQ": "Brasília, Brazil",
+          "beatRef": "Beat 07",
+          "significance": "Spearheaded the November 2020 launch of Pix that onboarded >90% of Brazilian adults and disrupted card MDRs."
+        },
+        {
+          "name": "Dilip Asbe",
+          "role": "MD & CEO, National Payments Corporation of India (NPCI)",
+          "countryOrHQ": "Mumbai, India",
+          "beatRef": "Beat 06",
+          "significance": "Scaled UPI to 241.6B transactions (₹314 lakh crore) in FY25–26 at 0% MDR and expanded UPI across 10–12 nations."
+        },
+        {
+          "name": "Sen. Dick Durbin, Sen. Roger Marshall & Pres. Donald Trump",
+          "role": "Co-sponsors of CCCA & U.S. President",
+          "countryOrHQ": "Washington, D.C. (USA)",
+          "beatRef": "Beat 04",
+          "significance": "Reintroduced the Credit Card Competition Act in January 2026 to mandate dual-network routing on U.S. credit cards, backed by President Trump."
+        },
+        {
+          "name": "U.S. Department of Justice (DOJ Antitrust Division)",
+          "role": "Federal Antitrust Enforcer",
+          "countryOrHQ": "Southern District of New York (USA)",
+          "beatRef": "Beat 04",
+          "significance": "Sued Visa on Sept 24, 2024 over 60%+ debit monopolization and Apple/PayPal/Square agreements; defeated Visa’s dismissal bid June 23, 2025."
+        },
+        {
+          "name": "European Central Bank (ECB) & EPI (Wero)",
+          "role": "Monetary Authority & European Bank Consortium",
+          "countryOrHQ": "Frankfurt & Brussels (EU)",
+          "beatRef": "Beat 08",
+          "significance": "Scaled Wero to ~57–60M users while reaching a Dec 2026 EU political agreement on the Digital Euro (2027 pilot / 2029 target)."
+        },
+        {
+          "name": "UK Payment Systems Regulator (PSR)",
+          "role": "UK Financial Regulator",
+          "countryOrHQ": "London, United Kingdom",
+          "beatRef": "Beat 08",
+          "significance": "Exposed +25% real scheme-fee inflation (£170M/yr), post-Brexit 5× fee hikes, and won a Jan 2026 High Court ruling upholding cross-border cap powers."
+        },
+        {
+          "name": "Afreximbank & African Union (PAPSS)",
+          "role": "Pan-African Settlement Infrastructure",
+          "countryOrHQ": "Cairo / Continental Africa",
+          "beatRef": "Beat 09",
+          "significance": "Linked 24 central banks across 31+ countries so intra-African trade settles in local currencies without New York/London correspondent tolls."
+        }
+      ]
+    }
+  },
+  "motionGraphicsDesignSystem": {
+    "resolution": "3840x2160 (16:9 Rec.709)",
+    "profileAnalysis": {
+      "dominantColors": [
+        {
+          "name": "Obsidian Pitch",
+          "hex": "#050608",
+          "role": "Natural studio outer perimeter and chalk-pinstripe wool suit"
+        },
+        {
+          "name": "Charcoal Slate",
+          "hex": "#14181F",
+          "role": "Tailored shoulder shadow and clean edge transition"
+        },
+        {
+          "name": "Brushed Platinum",
+          "hex": "#D4DCE4",
+          "role": "Machined beveled metallic \"$\" emblem directly behind figure"
+        }
+      ],
+      "secondaryColors": [
+        {
+          "name": "Warm Bronze Skin",
+          "hex": "#B97E5D",
+          "role": "Direct-gaze facial midtones, brow line, and expression"
+        },
+        {
+          "name": "Steel Ice Blue",
+          "hex": "#7C8EA3",
+          "role": "Eyes, crisp Bengal-stripe dress shirt, and silver hair sheen"
+        },
+        {
+          "name": "Oxblood Silk",
+          "hex": "#4A1920",
+          "role": "Woven dark burgundy and obsidian micro-dot tie"
+        }
+      ],
+      "contrastLevels": "Because the outer studio perimeter is already pure #050608 black while the centered portrait and brushed platinum \"$\" hold crisp natural highlight detail, foreground graphics are composed cleanly around the subject—using localized translucent panels, edge gradients, and flanking columns rather than blurring or darkening his face.",
+      "mainSubjectFeatures": "Front-facing Wall Street executive portrait with swept silver-and-charcoal hair, steel-blue eyes, pinstripe suit, striped shirt, and oxblood tie set before a machined metallic \"$\". Every facial feature and the \"$\" remain razor-sharp and unmistakable.",
+      "backgroundCharacteristics": "Native 1024 × 1024 square frame whose black outer edges blend seamlessly into a 3840 × 2160 (16:9) #050608 obsidian canvas. Positioning the portrait left, right, or center-flanked leaves wide, uncluttered obsidian zones for typography, charts, and maps.",
+      "lightingAndTone": "Crisp top-left editorial key light, sharp rim separation on silver hair, and satin metallic reflection across the beveled \"$\"—preserved at 100% saturation and full native contrast.",
+      "overallVisualIdentity": "Sharp investigative Wall Street authority: obsidian black, brushed steel, emerald market green, off-white paper, and restrained oxblood crimson.",
+      "harmoniousColors": [
+        {
+          "name": "Alabaster Off-White",
+          "hex": "#F8FAFC",
+          "usage": "Primary editorial headlines and clean mobile-legible numerals"
+        },
+        {
+          "name": "Market Emerald",
+          "hex": "#10B981",
+          "usage": "Capital inflows, Pix/UPI expansion, and sovereign growth rails"
+        },
+        {
+          "name": "Bullion Gold",
+          "hex": "#EAB308",
+          "usage": "Reserve concentration, historical anchors, and sovereign assets"
+        },
+        {
+          "name": "Restrained Crimson",
+          "hex": "#E11D48",
+          "usage": "Fee extraction, antitrust risk, and regulatory shock spikes"
+        },
+        {
+          "name": "Graphite Glass",
+          "hex": "#0B0F17",
+          "usage": "Localized translucent backing behind flanking data cards"
+        },
+        {
+          "name": "Precision Cyan",
+          "hex": "#38BDF8",
+          "usage": "Cross-border corridors, subsea routing, and system telemetry"
+        }
+      ],
+      "clashingColors": [
+        {
+          "name": "Heavy Gaussian Blur (>3px)",
+          "hex": "#334155",
+          "reason": "Destroys facial recognition, silver hair texture, and metallic \"$\" detail"
+        },
+        {
+          "name": "Full-Frame Dark Blankets",
+          "hex": "#020408",
+          "reason": "Hides the official channel mascot behind artificial grey mud"
+        },
+        {
+          "name": "Neon Cyberpunk / Arcade Pink",
+          "hex": "#EC4899",
+          "reason": "Breaks serious investigative documentary credibility"
+        }
+      ],
+      "permanentBackgroundSpecs": [
+        {
+          "label": "Canvas Master",
+          "value": "3840 × 2160 (16:9 Rec.709)"
+        },
+        {
+          "label": "Default Blur",
+          "value": "0px Crisp (Max 1–3px @ 4K only if needed)"
+        },
+        {
+          "label": "Exposure & Color",
+          "value": "Brightness 0.96–1.0 · Saturation 100%"
+        },
+        {
+          "label": "Portrait Framing",
+          "value": "Center-Flank, Left, Right, or Center-Arch"
+        }
+      ]
+    },
+    "systems": [
+      {
+        "id": "01",
+        "number": "01",
+        "title": "Global Financial Intelligence Dashboard",
+        "category": "Finance & Markets",
+        "tagline": "Flanking institutional terminal framing the unblurred Gekko portrait squarely between live asset cards and macro alerts.",
+        "portraitFraming": "center-flank",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Subtle 3.5% z-push drift on portrait with locked side HUD columns for editorial parallax.",
+        "storyArc": "Ticker locks top → Left market cards slide in → Right litigation wire drops → Bottom duopoly margin strip seals frame.",
+        "displayFont": "Barlow Condensed",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Obsidian Canvas",
+            "hex": "#050608"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "Dual obsidian flank wings house the financial telemetry on the left and right, leaving the central portrait window and metallic \"$\" 100% unobstructed at 0px blur.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 1,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur, zero center darkening; delicate side edge blending keeps natural obsidian backdrop seamless.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.12) 32%, rgba(5,6,8,0.0) 50%, rgba(5,6,8,0.12) 68%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "0px Crisp Center Window + Flank Blending"
+        },
+        "layoutArchitecture": "Symmetrical flanking architecture: top live ticker, 3 stacked sparkline cards in the left wing, unblocked Gekko portrait center, policy wire & FX in the right wing, bottom KPI strip.",
+        "animationApproach": "Staggered panel entrances from outer edges inward toward the subject, progressive SVG sparkline strokes, and subtle camera drift.",
+        "informationHierarchy": [
+          "1. Top composite tape & central crisp IT’S GEKKO portrait anchor",
+          "2. Left triple asset sparklines (U.S. Swipe Pool, Brent Crude, Gold)",
+          "3. Right DOJ/USTR policy wire & FX crosses",
+          "4. Lower-third duopoly financials ($23.5B Visa net profit / $16.9B+ MC)"
+        ],
+        "storytellingUseCase": "Market cold-opens introducing how daily financial tickers connect directly to sovereign regulatory shocks."
+      },
+      {
+        "id": "02",
+        "number": "02",
+        "title": "Geopolitical World Map System",
+        "category": "Geopolitics & Maps",
+        "tagline": "Portrait anchored cleanly on the left while an interactive sovereign payment world atlas unfolds across the right two-thirds.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Portrait glides smoothly into left third as world projection zooms slightly onto active payment arcs.",
+        "storyArc": "Subject establishes authority left → Continents trace in → Cross-border Pix/UPI/DOJ arcs fire → Callouts lock.",
+        "displayFont": "Playfair Display",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Obsidian Void",
+            "hex": "#050608"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Signal Cyan",
+            "hex": "#38BDF8"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          }
+        ],
+        "contrastStrategy": "Left-third portrait framing displays the full face, oxblood tie, and metallic \"$\" completely sharp at 0px blur while the dark world map occupies the right obsidian canvas.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right-side horizontal gradient opens clean dark space for cartography without touching the left portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.78) 46%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right Atlas Space"
+        },
+        "layoutArchitecture": "Asymmetric 35/65 split: unblurred Gekko portrait left, full geopolitical world projection with highlighted USA, Brazil, EU, India, and China territories right.",
+        "animationApproach": "Progressive border trace, pulsing node rings on Washington/São Paulo/Brussels/Mumbai, and animated directional arc dashes.",
+        "informationHierarchy": [
+          "1. Serif headline & crisp portrait presence establishing narrator authority",
+          "2. World projection with four active geopolitical payment jurisdictions",
+          "3. Animated cross-oceanic flow vectors",
+          "4. Bottom regional verification bar (85–90% ex-China/Russia share)"
+        ],
+        "storytellingUseCase": "Global scale chapters showing rival national payment networks rising across three continents simultaneously."
+      },
+      {
+        "id": "03",
+        "number": "03",
+        "title": "Investigative Connection Network",
+        "category": "Power & Networks",
+        "tagline": "Portrait commands the center frame while forensic legal tethers radiate outward to Apple, PayPal, Square, Mastercard, and the Fed.",
+        "portraitFraming": "center-flank",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Slow pull-back tracking reveal as case number locks and outer antitrust defendants branch off.",
+        "storyArc": "DOJ v. Visa badge locks below chin → Left & right partner nodes pop → Animated legal tethers link across flanks.",
+        "displayFont": "Space Mono",
+        "bodyFont": "Plus Jakarta Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Obsidian Canvas",
+            "hex": "#050608"
+          },
+          {
+            "name": "Subpoena Amber",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Litigation Red",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "All six institutional evidence cards sit cleanly in the left and right outer thirds, bridged by a lower-third DOJ docket plate below Gekko’s collar.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "0px crisp portrait center; subtle side-wing shadow panels give chalk-white network nodes 12:1 contrast.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.86) 0%, rgba(5,6,8,0.08) 34%, rgba(5,6,8,0) 50%, rgba(5,6,8,0.08) 66%, rgba(5,6,8,0.86) 100%)",
+          "tintLabel": "0px Center Subject + Flank Evidence Nodes"
+        },
+        "layoutArchitecture": "Centered portrait anchor with lower-chest DOJ Case No. 1:24-CV-07214 hub feeding 3 left nodes (Apple, PayPal/Square, NRF) and 3 right nodes (Mastercard, Federal Reserve, USTR).",
+        "animationApproach": "Outward Bezier tether draws from the lower-center case hub, staggered node entrances, and inline clause tag badges.",
+        "informationHierarchy": [
+          "1. Crisp central portrait framing the DOJ v. Visa (Sept 24, 2024) hub",
+          "2. Left domestic monopoly tethers (Apple revenue share, PayPal deterrence)",
+          "3. Right institutional counterparties (Fed Durbin cap, USTR Section 301)",
+          "4. Legal clause callout tags along active lines"
+        ],
+        "storytellingUseCase": "Antitrust breakdowns mapping hidden contracts, anti-steering penalties, and corporate counterparties."
+      },
+      {
+        "id": "04",
+        "number": "04",
+        "title": "Advanced Statistical Storytelling",
+        "category": "Finance & Markets",
+        "tagline": "Monumental $198.25B typography and multi-year escalation bars animate across the left two-thirds while Gekko anchors the right.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Gentle right-anchored portrait push while 2020–2025 vertical bars climb progressively with the narrator.",
+        "storyArc": "Hero $198.25B figure stamps top-left → 6-year bar sequence rises → EU 0.2%/0.3% baseline slices across → Boston Fed callout locks.",
+        "displayFont": "Anton",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Editorial Cream",
+            "hex": "#FAF8F5"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#D97706"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          }
+        ],
+        "contrastStrategy": "Right-third portrait placement leaves the entire left 66% obsidian field dedicated to crisp oversized numerals and animated bar geometry.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; left statistical column uses clean dark studio space transitioning smoothly into the crisp right portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.80) 56%, rgba(5,6,8,0.0) 72%, rgba(5,6,8,0.0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Data Stage"
+        },
+        "layoutArchitecture": "Left 65% data column: giant $198.25B Nilson Report hero stat, 2020–2025 vertical fee bar chart with EU cap comparison line, and Boston Fed $15B–$30B box; right 35% crisp portrait.",
+        "animationApproach": "Bottom-up staggered bar scaling paired with left-to-right European statutory cap line draw.",
+        "informationHierarchy": [
+          "1. Monumental $198.25B annual U.S. swipe fee headline",
+          "2. 2020–2025 vertical fee escalation bars",
+          "3. EU 0.20%/0.30% cap comparison baseline",
+          "4. Boston Fed $15B–$30B regressive transfer box + right portrait anchor"
+        ],
+        "storytellingUseCase": "Statistical proof beats connecting corporate revenue spikes directly to >$1,200/year family shelf inflation."
+      },
+      {
+        "id": "05",
+        "number": "05",
+        "title": "Corporate Power & Ownership Map",
+        "category": "Power & Networks",
+        "tagline": "Portrait anchored left while the $34T Big Three pyramid (BlackRock, Vanguard, State Street) and $22.8B Panama Ports deal unfold right.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Smooth downward hierarchy trace as each institutional pillar fills its AUM bar beside the subject.",
+        "storyArc": "$34T Apex header locks → Three asset-manager pillars fill → Connector lines drop to Visa/MC & Panama Ports.",
+        "displayFont": "Oswald",
+        "bodyFont": "Plus Jakarta Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Bullion Brass",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#34D399"
+          },
+          {
+            "name": "Alabaster",
+            "hex": "#F8FAFC"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Gold hairline frames on dark translucent graphite sit cleanly in the right 65% zone while the left portrait remains 100% sharp and untouched.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right-wing soft obsidian backdrop separates gold corporate charts cleanly from the left portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.82) 45%, rgba(5,6,8,0.9) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right Ownership Tree"
+        },
+        "layoutArchitecture": "Left unblurred portrait; right two-thirds structured in 3 ownership tiers: $33–34T Big Three apex → BlackRock ($15.49T) / Vanguard ($12T) / State Street ($6T) → Common Visa/MC ownership & $22.8B Panama Ports.",
+        "animationApproach": "Top-down orthogonal connector lines draw into AUM fill bars, concluding with the infrastructure ports card.",
+        "informationHierarchy": [
+          "1. $33–$34T Big Three apex banner + left portrait presence",
+          "2. Three proportional asset-manager AUM bars",
+          "3. Shared shareholder link across Visa & Mastercard",
+          "4. Physical $22.8B Panama Canal Ports extension"
+        ],
+        "storytellingUseCase": "Exposing common institutional shareholders across competing corporate networks and critical infrastructure."
+      },
+      {
+        "id": "06",
+        "number": "06",
+        "title": "Timeline & Historical Investigation",
+        "category": "Forensic & Process",
+        "tagline": "Archival 1958–2026 chronology arches cleanly across the top and flanks around Gekko’s upper-center frame with subtle 2px @ 4K optical soften.",
+        "portraitFraming": "center-arch",
+        "blurAt4K": "2px Light Optical (@4K)",
+        "cameraMotion": "Horizontal timeline tracking left-to-right across 68 years while the portrait subtly pushes forward.",
+        "storyArc": "1958 Fresno card opens left → Spine sweeps over lower-chest baseline → 2015 EU & 2020 Pix rise → 2025/26 climax glows crimson.",
+        "displayFont": "Libre Baskerville",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Archival Parchment",
+            "hex": "#F5EFE6"
+          },
+          {
+            "name": "Sepia Brass",
+            "hex": "#D4A373"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Noticeably different framing: the 1958–2026 spine passes across the lower collar level (y=510) while flanking milestone cards frame Gekko’s face and \"$\", using a whisper-light 0.8px web (~2px @ 4K) optical soften.",
+        "backgroundTreatment": {
+          "blurPx": 0.8,
+          "brightness": 0.94,
+          "contrast": 1.02,
+          "saturate": 0.96,
+          "scrimDescription": "Whisper-light 0.8px (~2px @ 4K) optical soften; subject face and metallic \"$\" remain fully recognizable.",
+          "scrimCss": "linear-gradient(180deg, rgba(5,6,8,0.68) 0%, rgba(5,6,8,0.06) 28%, rgba(5,6,8,0.12) 64%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "Max 2px@4K Light Soften + Lower Spine Framing"
+        },
+        "layoutArchitecture": "Top archival headline, 3 left historical cards (1958, 1970, 1976), 3 right modern inflection cards (2015, 2020, 2025/26), joined by a lower horizontal brass timeline spine.",
+        "animationApproach": "Left-to-right brass spine draw, sequential era node illumination, and staggered card reveals.",
+        "informationHierarchy": [
+          "1. Archival serif title & recognizable central portrait",
+          "2. Left historical origins (1958 Fresno → 1970 NBI → 1976 Visa)",
+          "3. Right modern rupture (2015 EU IFR → 2020 Pix/UPI → 2025/26 DOJ & Tariffs)",
+          "4. Lower brass chronology spine tying both halves together"
+        ],
+        "storytellingUseCase": "Long-arc historical documentaries linking a 1950s banking experiment to 2026 geopolitical trade disputes."
+      },
+      {
+        "id": "07",
+        "number": "07",
+        "title": "Economic Cause-and-Effect System",
+        "category": "Forensic & Process",
+        "tagline": "Portrait anchored right while a 5-stage economic domino cascade climbs diagonally across the left two-thirds.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Stepped progression lighting up each causal step in rhythm with spoken narration.",
+        "storyArc": "Stage 01 2.35% Toll fires → Stages 02–04 trace retail shelf inflation → Stage 05 $30B transfer locks beside portrait.",
+        "displayFont": "Archivo",
+        "bodyFont": "DM Sans",
+        "monoFont": "Space Mono",
+        "palette": [
+          {
+            "name": "Amber Copper",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Signal Orange",
+            "hex": "#F97316"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "Diagonal ascending causal cards fill the left 65% obsidian canvas cleanly while Gekko anchors the right third at full 0px clarity.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; left gradient scrim backs causal ladder without dimming the right portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.80) 58%, rgba(5,6,8,0) 74%, rgba(5,6,8,0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Causal Ladder"
+        },
+        "layoutArchitecture": "Left 65% ascending 5-step domino ladder linked by dashed flow arrows plus Boston Fed macro summary bar; right 35% crisp portrait.",
+        "animationApproach": "Sequential 0.14s staggered stage illumination and animated directional flow pipes.",
+        "informationHierarchy": [
+          "1. Trigger stage (2.35% avg merchant swipe fee)",
+          "2. Transmission rungs (Margin Squeeze → Retail Markup → >$1,200/yr Family Burden)",
+          "3. Outcome rung ($15B–$30B regressive transfer & sovereign exits)",
+          "4. Right subject portrait anchor"
+        ],
+        "storytellingUseCase": "Explaining why wholesale technical fees or tariffs show up as higher grocery prices for everyday families."
+      },
+      {
+        "id": "08",
+        "number": "08",
+        "title": "Human Character & Influence Explanation",
+        "category": "Power & Networks",
+        "tagline": "Gekko anchors the left editorial column while three payment architects (Dee Hock, Gabriel Galípolo, Dilip Asbe) compare right.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Smooth vertical dossier slide-ins per historical/modern figure opposite the narrator’s portrait.",
+        "storyArc": "Narrator portrait opens left → Dee Hock (1970) → Gabriel Galípolo (Pix) → Dilip Asbe (UPI) lock sequentially.",
+        "displayFont": "Cormorant Garamond",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Platinum Mist",
+            "hex": "#E2E8F0"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Oxblood Accent",
+            "hex": "#9F1239"
+          }
+        ],
+        "contrastStrategy": "Three horizontal executive dossier rows sit cleanly in the right 64% space so the main channel portrait remains crisp on the left.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right-aligned translucent graphite rows preserve the left portrait and metallic \"$\" intact.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.82) 45%, rgba(5,6,8,0.92) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right Dossier Stack"
+        },
+        "layoutArchitecture": "Left crisp Gekko portrait; right 3 stacked editorial serif character dossiers pairing bespoke vector emblems, roles, and verified transaction volume figures.",
+        "animationApproach": "Staggered horizontal dossier reveals and crisp underline rules.",
+        "informationHierarchy": [
+          "1. Editorial Cormorant Garamond title & left narrator portrait",
+          "2. Dee Hock (1970 NBI / Visa blueprint)",
+          "3. Gabriel Galípolo (Central Bank of Brazil · 79.8B Pix txs)",
+          "4. Dilip Asbe (NPCI India · 241.6B UPI txs)"
+        ],
+        "storytellingUseCase": "Character-led documentary segments spotlighting the individuals behind global financial architectures."
+      },
+      {
+        "id": "09",
+        "number": "09",
+        "title": "International Trade & Supply Chain",
+        "category": "Geopolitics & Maps",
+        "tagline": "Maritime corridor map sweeps across the upper-right & flanks while the central portrait anchors the chokepoint story.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Smooth pan along East Asia–Panama–Atlantic shipping curves toward the $22.8B canal buyout callout.",
+        "storyArc": "Taiwan Fab origin pulses → Malacca & Panama Canal lanes stream → $22.8B BlackRock-GIP port stake locks.",
+        "displayFont": "Syne",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Maritime Cyan",
+            "hex": "#22D3EE"
+          },
+          {
+            "name": "Cargo Amber",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "Right-third portrait placement keeps the entire left two-thirds uncluttered for glowing cyan sea lanes and amber chokepoint cards.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; crisp maritime chart panel on the left leaves the right portrait untouched.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.9) 0%, rgba(5,6,8,0.8) 58%, rgba(5,6,8,0) 74%, rgba(5,6,8,0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Maritime Chart"
+        },
+        "layoutArchitecture": "Left 65% maritime corridor canvas (Taiwan → Malacca → Panama Balboa/Cristobal → Rotterdam/U.S. East) + 3 bottom freight cards; right 35% unblurred portrait.",
+        "animationApproach": "Continuous dashed vessel paths along sea lanes, pulsing Panama chokepoint ring, and bottom manifest reveal.",
+        "informationHierarchy": [
+          "1. Animated East Asia–Panama–Atlantic sea lane corridors",
+          "2. Pulsing Panama Canal chokepoint ($22.8B port deal)",
+          "3. Transshipment & tariff telemetry strip",
+          "4. Right crisp portrait presence"
+        ],
+        "storytellingUseCase": "Supply-chain investigations connecting corporate infrastructure deals to physical maritime chokepoints."
+      },
+      {
+        "id": "10",
+        "number": "10",
+        "title": "Money Flow & Financial Distribution",
+        "category": "Finance & Markets",
+        "tagline": "Portrait anchored cleanly on the left while a luminous Sankey fee-splitting river traces where every $198.25B dollar lands.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Left-to-right flow tracking following money packets from the checkout pool into bank, network, and processor buckets.",
+        "storyArc": "$198.25B Source bar fills → 4 proportional Bezier rivers stream right → Destination dollar & margin boxes lock.",
+        "displayFont": "Plus Jakarta Sans",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Amber Split",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "Placing Gekko in the left third turns the entire right two-thirds into a crystal-clear obsidian balance sheet for high-contrast Sankey ribbons.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right two-thirds obsidian sheet keeps Sankey streams vibrant without masking the left portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.82) 44%, rgba(5,6,8,0.92) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right Sankey Ledger"
+        },
+        "layoutArchitecture": "Left 34% unblurred portrait; right 66% proportional Sankey diagram splitting $198.25B U.S. swipe fees into Issuing Bank (~75%), Network Assessment (~15%), Acquirer Markup (~10%), and Cash-Subsidy Transfer.",
+        "animationApproach": "Bezier ribbon draws combined with continuous dashed packet flow and destination percentage lock-ins.",
+        "informationHierarchy": [
+          "1. Left source column ($198.25B / ~2.35% avg fee)",
+          "2. Proportional colored Sankey ribbons",
+          "3. Right recipient ledger boxes with exact share & margin context",
+          "4. Left crisp Gekko portrait"
+        ],
+        "storytellingUseCase": "Visualizing hidden fee economics so viewers immediately grasp who collects every penny of a card swipe."
+      },
+      {
+        "id": "11",
+        "number": "11",
+        "title": "Political Power Structure",
+        "category": "Power & Networks",
+        "tagline": "Balanced flanking power chart framing Gekko at the center between domestic U.S. antitrust regulators and foreign central banks.",
+        "portraitFraming": "center-flank",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Symmetrical architectural reveal contrasting Washington enforcement on the left against sovereign central banks on the right.",
+        "storyArc": "Top executive tier locks → Left U.S. DOJ/USTR paradox builds → Right BCB/NPCI/ECB/PSR counters drop in.",
+        "displayFont": "Playfair Display",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Capitol White",
+            "hex": "#F8FAFC"
+          },
+          {
+            "name": "Executive Gold",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Federal Cyan",
+            "hex": "#38BDF8"
+          },
+          {
+            "name": "Sovereign Crimson",
+            "hex": "#E11D48"
+          }
+        ],
+        "contrastStrategy": "Left and right vertical governance columns flank the central portrait cleanly, joined by top executive and bottom friction bars.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; crisp center portrait divides domestic U.S. enforcement (left) from foreign monetary rivals (right).",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.08) 34%, rgba(5,6,8,0) 50%, rgba(5,6,8,0.08) 66%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "0px Center Subject + Bilateral Power Columns"
+        },
+        "layoutArchitecture": "Top policy banner above head, left column (U.S. DOJ SDNY + USTR Section 301), center crisp portrait, right column (BCB Brazil, RBI/NPCI India, ECB, UK PSR).",
+        "animationApproach": "Opposing lateral card reveals highlighting the policy clash between domestic antitrust and foreign trade retaliation.",
+        "informationHierarchy": [
+          "1. Top policy paradox header + centered crisp portrait",
+          "2. Left column: U.S. domestic prosecution vs trade protection",
+          "3. Right column: Sovereign counter-regulators worldwide",
+          "4. Lower-third Section 301 vs Digital Rails summary"
+        ],
+        "storytellingUseCase": "Statecraft explainers revealing contradictions inside national trade and antitrust policy."
+      },
+      {
+        "id": "12",
+        "number": "12",
+        "title": "Regional Conflict & Military Geography",
+        "category": "Geopolitics & Maps",
+        "tagline": "Portrait anchors the right third while tactical chokepoint telemetry maps Hormuz, Suez/Red Sea, Malacca, and Panama left.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Measured tactical radar sweep across four maritime bottlenecks with zero distracting visual clutter.",
+        "storyArc": "Strategic corridor spine traces → Four chokepoint rings pulse → Diversion & insurance readouts lock.",
+        "displayFont": "Barlow Condensed",
+        "bodyFont": "Archivo",
+        "monoFont": "Space Mono",
+        "palette": [
+          {
+            "name": "Radar Amber",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Alert Crimson",
+            "hex": "#EF4444"
+          },
+          {
+            "name": "Tactical Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Left 65% tactical reconnaissance map keeps every chokepoint ring and percentage razor-sharp while Gekko anchors the right third at 0px blur.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; tactical dark panel sits left of the portrait so facial features stay 100% crisp.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.9) 0%, rgba(5,6,8,0.82) 58%, rgba(5,6,8,0) 74%, rgba(5,6,8,0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Tactical Grid"
+        },
+        "layoutArchitecture": "Left 65% strategic belt map plotting Panama (~5%), Suez/Red Sea (~12%), Strait of Hormuz (~20% petroleum), and Malacca + 2 bottom risk cards; right 35% crisp portrait.",
+        "animationApproach": "Expanding choke-ring pulses on physical bottlenecks and smooth convoy flow lines.",
+        "informationHierarchy": [
+          "1. Verified maritime chokepoint throughput figures",
+          "2. Convoy transit spine & pulsing risk rings",
+          "3. Rerouting (+10–14 days) & insurance surge cards",
+          "4. Right portrait presence"
+        ],
+        "storytellingUseCase": "Geopolitical energy and shipping risk segments grounded in real maritime geography."
+      },
+      {
+        "id": "13",
+        "number": "13",
+        "title": "Financial Comparison System",
+        "category": "Finance & Markets",
+        "tagline": "Symmetrical mirror showdown flanking the centered unblurred \"$\" and portrait: Visa ($15.7T) left vs. Mastercard ($10.6T) right.",
+        "portraitFraming": "center-flank",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Opposing outward bar expansion from each flank toward the outer frame margins while the center \"$\" stands firm.",
+        "storyArc": "VISA vs MASTERCARD headers lock left & right → 5 metric pairs extend in sync → Combined $26.3T footer closes.",
+        "displayFont": "Oswald",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Visa Cobalt",
+            "hex": "#3B82F6"
+          },
+          {
+            "name": "Mastercard Amber",
+            "hex": "#F97316"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Putting Visa in the left flank and Mastercard in the right flank lets the metallic \"$\" and Gekko portrait serve as the literal center axis between the two giants.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 1,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; subtle cobalt-left / amber-right edge washes highlight each wing without touching the center portrait.",
+          "scrimCss": "linear-gradient(90deg, rgba(12,26,58,0.72) 0%, rgba(5,6,8,0.12) 33%, rgba(5,6,8,0) 50%, rgba(5,6,8,0.12) 67%, rgba(54,22,8,0.72) 100%)",
+          "tintLabel": "0px Center Portrait Axis + Split Flank Washes"
+        },
+        "layoutArchitecture": "Left flank: Visa FY26 ($15.7T, 61.2% margin, $23.5B net, 34,800 staff); Center: crisp Gekko + \"$\"; Right flank: Mastercard ($10.6T GDV, 57.6% margin, $16.9B+ rev, 41% VAS).",
+        "animationApproach": "Simultaneous opposing horizontal bar fills and staggered metric reveals.",
+        "informationHierarchy": [
+          "1. Flanking corporate headers (VISA INC. vs MASTERCARD)",
+          "2. Center unblurred portrait & metallic \"$\" axis",
+          "3. Four paired operating comparison bars per wing",
+          "4. Lower-third combined $26.3T+ duopoly benchmark"
+        ],
+        "storytellingUseCase": "Head-to-head corporate breakdowns exposing near-identical 57%–61% operating margins."
+      },
+      {
+        "id": "14",
+        "number": "14",
+        "title": "Document & Evidence Analysis",
+        "category": "Forensic & Process",
+        "tagline": "Crisp portrait anchors the right third while primary DOJ, USTR Section 301, and UK PSR filings animate with yellow highlighters left.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Subtle evidence desk push-in as yellow highlighter sweeps underline exact court quotes in real time.",
+        "storyArc": "DOJ SDNY filing rises left → Three yellow highlighter bands wipe across quotes → EXHIBIT A stamp locks → USTR & UK PSR cards drop.",
+        "displayFont": "Libre Baskerville",
+        "bodyFont": "Plus Jakarta Sans",
+        "monoFont": "Space Mono",
+        "palette": [
+          {
+            "name": "Paper Ivory",
+            "hex": "#F5F2EB"
+          },
+          {
+            "name": "Highlight Yellow",
+            "hex": "#FACC15"
+          },
+          {
+            "name": "Docket Crimson",
+            "hex": "#DC2626"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Ivory court filings sit entirely in the left 64% frame with razor-sharp contrast while the right portrait stays unobstructed and unblurred.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; dark left evidence desk edge maximizes paper contrast while preserving the right portrait intact.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.8) 58%, rgba(5,6,8,0) 74%, rgba(5,6,8,0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Evidence Desk"
+        },
+        "layoutArchitecture": "Left 64%: U.S. v. Visa Amended Complaint (June 23, 2025) paper sheet + compact USTR & UK PSR evidence cards below; right 36%: crisp Gekko portrait.",
+        "animationApproach": "Document card slide-up followed by sequential clip-path yellow highlighter sweeps.",
+        "informationHierarchy": [
+          "1. Verbatim court quotation highlighted in yellow (\"60%+ U.S. debit\")",
+          "2. $7B+ annual debit fee & exclusivity allegations",
+          "3. Supporting USTR Section 301 & UK PSR MR22/1.10 cards",
+          "4. Right portrait presence"
+        ],
+        "storytellingUseCase": "High-trust investigative proof beats showing primary federal filings verbatim on screen."
+      },
+      {
+        "id": "15",
+        "number": "15",
+        "title": "Technology & Digital Infrastructure",
+        "category": "Forensic & Process",
+        "tagline": "Portrait anchors left while a 4-tier technical infrastructure stack traces hardware rails up to 41%-revenue AI & fraud APIs.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Vertical packet telemetry climbs from physical POS silicon up to BlackRock Aladdin and Mastercard Cyber AI layers.",
+        "storyArc": "Physical Layer 01 lights up → Subsea & Sovereign UPI 800M/day layers stack → AI/API margin crown locks.",
+        "displayFont": "Syne",
+        "bodyFont": "Plus Jakarta Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Precision Cyan",
+            "hex": "#22D3EE"
+          },
+          {
+            "name": "Silicon Violet",
+            "hex": "#A78BFA"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#34D399"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Right two-thirds technical stack tiles use dark glass panels with crisp cyan/emerald readouts while Gekko anchors the left cleanly.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right technical zone remains deep obsidian while the left portrait keeps natural contrast.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.84) 45%, rgba(5,6,8,0.92) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right System Stack"
+        },
+        "layoutArchitecture": "Left 34% unblurred portrait; right 66% four horizontal stacked architecture modules with dual vertical packet conduits.",
+        "animationApproach": "Bottom-to-top tier activation paired with continuous dashed vertical data-bus movement.",
+        "informationHierarchy": [
+          "1. Layer 04: Value-Added AI & Risk APIs (41% MC Rev · 60%+ Margin)",
+          "2. Layer 03: Sovereign Switches (UPI 800M txs/day · Pix)",
+          "3. Layer 02: Global Clearing ($26.3T+ VisaNet / Banknet)",
+          "4. Layer 01: Compute, HSMs & QR Terminals"
+        ],
+        "storytellingUseCase": "Explaining how legacy card giants pivot into high-margin data, fraud AI, and software infrastructure."
+      },
+      {
+        "id": "16",
+        "number": "16",
+        "title": "Energy & Commodity Intelligence",
+        "category": "Finance & Markets",
+        "tagline": "Dual radial commodity gauges flank the left while import-exposure bars occupy the right, keeping Gekko sharp in the middle.",
+        "portraitFraming": "center-flank",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Smooth radial gauge arc sweeps on the left wing mirrored by horizontal exposure bar fills on the right wing.",
+        "storyArc": "Brent & Gold sample gauges sweep left → Center portrait anchors → East Asia/EU/USD dependency bars fill right.",
+        "displayFont": "Anton",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Crude Amber",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          }
+        ],
+        "contrastStrategy": "Circular gauges sit inside the left wing and horizontal dependency bars inside the right wing, leaving the central portrait completely clean.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 1,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; dual lateral scrims cleanly frame Gekko’s face and brushed \"$\" right down the center.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.12) 33%, rgba(5,6,8,0) 50%, rgba(5,6,8,0.12) 67%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "0px Center Subject + Flank Commodity Gauges"
+        },
+        "layoutArchitecture": "Left flank: Brent Crude & Spot Gold radial gauges (marked illustrative sample); Center: crisp portrait; Right flank: 4 physical energy & USD settlement dependency bars.",
+        "animationApproach": "Synchronized radial stroke-dasharray sweeps and left-to-right dependency bar scaling.",
+        "informationHierarchy": [
+          "1. Central unblurred subject anchoring commodity authority",
+          "2. Left radial price/reserve gauges (illustrative sample feed)",
+          "3. Right seaborne crude, LNG, and USD settlement share bars",
+          "4. Bottom inflation pass-through summary"
+        ],
+        "storytellingUseCase": "Macro-energy segments connecting crude/LNG dependency and gold hedges to currency sovereignty."
+      },
+      {
+        "id": "17",
+        "number": "17",
+        "title": "Multi-Country Comparison Map",
+        "category": "Geopolitics & Maps",
+        "tagline": "Six-country scorecard (USA, Brazil, India, EU-27, UK, Australia) arranged in balanced 3+3 wings around the portrait with light 2px@4K soften.",
+        "portraitFraming": "center-arch",
+        "blurAt4K": "2px Light Optical (@4K)",
+        "cameraMotion": "Balanced lateral push revealing Western fee caps/hikes on one flank and Global South instant rails on the other.",
+        "storyArc": "Headline locks top → Left Atlantic jurisdictions (USA, EU, UK) drop → Right growth/APAC rails (Brazil, India, Australia) lock.",
+        "displayFont": "Barlow Condensed",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Signal Cyan",
+            "hex": "#38BDF8"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#EAB308"
+          }
+        ],
+        "contrastStrategy": "Splitting the 6 countries into 3 left cards (USA, EU-27, UK) and 3 right cards (Brazil, India, Australia) preserves the central portrait window with only 0.8px (~2px @ 4K) optical soften.",
+        "backgroundTreatment": {
+          "blurPx": 0.8,
+          "brightness": 0.96,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Whisper-light 0.8px (~2px @ 4K) optical soften; 3+3 lateral columns leave Gekko’s face clear center-stage.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.88) 0%, rgba(5,6,8,0.12) 34%, rgba(5,6,8,0) 50%, rgba(5,6,8,0.12) 66%, rgba(5,6,8,0.88) 100%)",
+          "tintLabel": "Max 2px@4K Light Soften + 3+3 Jurisdiction Wings"
+        },
+        "layoutArchitecture": "Top banner headline; Left 3-card stack (USA 2.35% · EU 0.2/0.3% · UK 5× Brexit); Center crisp portrait; Right 3-card stack (Brazil Pix 55.2% · India UPI 0% · Australia 0.30%).",
+        "animationApproach": "Staggered country card reveals with animated horizontal fee-cap / adoption velocity bars.",
+        "informationHierarchy": [
+          "1. Top divergence thesis (8×–10× U.S. fee gap)",
+          "2. Left regulatory comparison cards (USA, EU, UK)",
+          "3. Center Gekko portrait anchor",
+          "4. Right instant/capped sovereign rails (Brazil, India, Australia)"
+        ],
+        "storytellingUseCase": "Cross-border comparative segments contrasting unregulated U.S. swipe fees against sovereign caps and QR rails."
+      },
+      {
+        "id": "18",
+        "number": "18",
+        "title": "Sequential Explanation & Process Animation",
+        "category": "Forensic & Process",
+        "tagline": "Crisp portrait anchors the left while dual parallel process rails compare 4-party T+2 card clearing against 2-second sovereign QR.",
+        "portraitFraming": "left",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Horizontal mechanical tracking tracing packet speed from checkout tap to merchant settlement.",
+        "storyArc": "Track A Card Tap enters toll gates → Track B QR bypasses intermediaries in 2s → Net merchant payout contrast locks.",
+        "displayFont": "Plus Jakarta Sans",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Market Emerald",
+            "hex": "#10B981"
+          },
+          {
+            "name": "Blueprint Cyan",
+            "hex": "#38BDF8"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Placing Gekko cleanly on the left leaves two wide horizontal swim-lanes across the right 65% so every step box reads clearly even on mobile screens.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; right technical canvas stays dark obsidian while the left portrait remains 100% legible.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0) 0%, rgba(5,6,8,0) 30%, rgba(5,6,8,0.84) 44%, rgba(5,6,8,0.92) 100%)",
+          "tintLabel": "0px Left-Anchored Portrait + Right Dual-Rail Diagram"
+        },
+        "layoutArchitecture": "Left 34% unblurred portrait; right 66% dual 4-stage horizontal process tracks (Legacy Card T+2 / 2.35% vs Sovereign QR 2s / 0% MDR).",
+        "animationApproach": "Sequential left-to-right node reveals with continuous animated packet paths.",
+        "informationHierarchy": [
+          "1. Dual track header contrasting speed & fee toll",
+          "2. Track A: Card Tap → Acquirer → VisaNet → Issuer (T+2 / 2.35%)",
+          "3. Track B: QR Scan → Open API → Central Bank → Instant (2s / 0%)",
+          "4. Left portrait narrator anchor"
+        ],
+        "storytellingUseCase": "Technical clarity explainers showing viewers exactly why Pix and UPI eliminate 4-party card rent."
+      },
+      {
+        "id": "19",
+        "number": "19",
+        "title": "Market Crisis & Economic Shock",
+        "category": "Finance & Markets",
+        "tagline": "Portrait stands sharp on the right while a stark post-Brexit 5× interchange spike curve cuts across the left two-thirds.",
+        "portraitFraming": "right",
+        "blurAt4K": "0px (Zero Blur)",
+        "cameraMotion": "Deliberate tension push on the crisis cliff as the baseline jumps from 0.30% to 1.50%.",
+        "storyArc": "Calm 0.2%/0.3% baseline draws → Vertical Brexit cap-removal cliff strikes → Crimson curve leaps 5× → UK PSR & family drag cards lock.",
+        "displayFont": "Anton",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Shock Crimson",
+            "hex": "#E11D48"
+          },
+          {
+            "name": "Stress Amber",
+            "hex": "#F59E0B"
+          },
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          },
+          {
+            "name": "Obsidian",
+            "hex": "#050608"
+          }
+        ],
+        "contrastStrategy": "Controlled crimson shock zones sit cleanly in the left two-thirds while Gekko’s unblurred portrait and oxblood tie command the right third.",
+        "backgroundTreatment": {
+          "blurPx": 0,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Zero blur; left crisis chart area uses clean dark slate while the right portrait keeps full clarity.",
+          "scrimCss": "linear-gradient(90deg, rgba(5,6,8,0.9) 0%, rgba(5,6,8,0.82) 58%, rgba(5,6,8,0) 74%, rgba(5,6,8,0) 100%)",
+          "tintLabel": "0px Right-Anchored Portrait + Left Shock Curve"
+        },
+        "layoutArchitecture": "Left 65%: Post-Brexit 5× fee spike inflection chart (0.20%/0.30% → 1.15%/1.50%) + 2 bottom crisis impact cards (UK PSR +25%, Africa 8.78% remittance); right 35%: crisp portrait.",
+        "animationApproach": "Two-phase stroke draw crossing the yellow regulatory cliff into the pulsing crimson peak.",
+        "informationHierarchy": [
+          "1. Condensed shock headline (WHEN CAPS VANISH: 5× SPIKE)",
+          "2. Inflection curve & crimson extraction delta zone",
+          "3. UK PSR & cross-border remittance burden cards",
+          "4. Right crisp Gekko portrait"
+        ],
+        "storytellingUseCase": "High-tension turning-point beats illustrating immediate consumer damage when statutory price caps disappear."
+      },
+      {
+        "id": "20",
+        "number": "20",
+        "title": "Hybrid Cinematic Editorial Composition",
+        "category": "Power & Networks",
+        "tagline": "Signature flagship IT’S GEKKO composition framing the crisp, unblurred portrait and metallic \"$\" at center between editorial proof and KPI wings.",
+        "portraitFraming": "center-arch",
+        "blurAt4K": "1.5px Light Optical (@4K)",
+        "cameraMotion": "Restrained signature dolly-in across the centered Gekko portrait as headline, timeline ribbon, court exhibit, and KPI wings lock.",
+        "storyArc": "THE INVISIBLE TOLLBOOTH headline opens top-left → 1958–2026 ribbon draws top-right → Left exhibit & right scoreboard frame Gekko → 3 bottom KPIs seal.",
+        "displayFont": "Playfair Display",
+        "bodyFont": "DM Sans",
+        "monoFont": "JetBrains Mono",
+        "palette": [
+          {
+            "name": "Off-White",
+            "hex": "#F8FAFC"
+          },
+          {
+            "name": "Bullion Gold",
+            "hex": "#EAB308"
+          },
+          {
+            "name": "Signal Cyan",
+            "hex": "#22D3EE"
+          },
+          {
+            "name": "Restrained Crimson",
+            "hex": "#E11D48"
+          }
+        ],
+        "contrastStrategy": "Master editorial layout: top corners, outer flanks, and lower-third margins form a clear theatrical frame around Gekko’s unhidden eyes, pinstripe suit, oxblood tie, and metallic \"$\".",
+        "backgroundTreatment": {
+          "blurPx": 0.5,
+          "brightness": 0.98,
+          "contrast": 1.02,
+          "saturate": 1,
+          "scrimDescription": "Virtually zero blur (0.5px web / ~1.5px @ 4K); outer-edge localized scrims preserve 100% subject recognition.",
+          "scrimCss": "radial-gradient(circle at 50% 44%, rgba(5,6,8,0) 24%, rgba(5,6,8,0.68) 64%, rgba(5,6,8,0.9) 100%)",
+          "tintLabel": "Signature Zero-Obscurity Theatrical Frame"
+        },
+        "layoutArchitecture": "Top-left serif title, top-right 1958–2026 timeline ribbon, left R$ 10 coconut exhibit card, right global volume bars ($26.3T / 79.8B Pix / 241.6B UPI), unobstructed center portrait, and 3 bottom KPI panels.",
+        "animationApproach": "Orchestrated documentary climax combining slide-up headlines, timeline draw, yellow highlighter wipe, and horizontal KPI bars.",
+        "informationHierarchy": [
+          "1. Flagship serif headline & unmistakable central Gekko portrait + \"$\"",
+          "2. Top-right 1958–2026 historical chronology",
+          "3. Flanking R$ 10 coconut exhibit & global payment volume bars",
+          "4. Lower-third verified headline metrics ($198.25B / 61.2% / $15.49T)"
+        ],
+        "storytellingUseCase": "Signature channel cold-opens, Act IV documentary climaxes, and flagship brand packaging for IT’S GEKKO."
+      }
+    ]
+  }
+}
